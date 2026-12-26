@@ -1,0 +1,503 @@
+AXON|A|Makes Taser stun guns, police body cameras and the cloud software that stores the footage
+BA|1D|Builds commercial jets such as the 737 and 787, plus military aircraft and satellites
+GD|D|Builds Abrams tanks, nuclear submarines and Gulfstream private jets
+GE|1D|Makes and services jet engines for airlines and militaries, the business left after a famous conglomerate split up
+HII|D|America's largest military shipbuilder and sole builder of its nuclear aircraft carriers
+HONA|D|Makes avionics, auxiliary power units and business jet engines; spun out of an automation giant in 2026
+HWM|D|Casts turbine blades and forges fasteners and wheels for jet engines, planes and trucks
+LHX|D|Defense contractor known for military radios, sensors and Aerojet Rocketdyne rocket motors
+LMT|1D|World's largest defense contractor, maker of the F-35 fighter and Black Hawk helicopter
+NOC|D|Builds the B-21 stealth bomber, spacecraft and the Sentinel missile system
+RTX|1D|Parent of Pratt & Whitney engines, Collins Aerospace and the maker of Patriot missiles
+TDG|D|Buys up makers of proprietary aircraft parts and earns most of its profit from aftermarket spares
+TXT|D|Owns Cessna, Beechcraft and Bell helicopters
+DE|1|Sells green and yellow tractors, combines and other farm machinery
+CHRW||Freight broker that matches shippers with trucking companies without owning a big fleet itself
+EXPD||Seattle-area freight forwarder that arranges air and ocean cargo and customs clearance
+FDX|1|Overnight express delivery pioneer with a giant air hub in Memphis
+UPS|1|Package delivery company known for its brown trucks
+ALLE||Makes door locks and security hardware, including Schlage
+AOS||Makes residential and commercial water heaters and boilers
+CARR||Air conditioning and refrigeration maker named after the inventor of modern A/C, spun off from United Technologies
+JCI||Supplies HVAC, fire, security and control systems for large buildings; once a car battery and seat maker
+LII||Texas-based maker of home furnaces and air conditioners sold largely direct to dealers
+MAS||Owns Delta faucets and Behr paint
+TT||Irish-domiciled climate company that sells commercial HVAC and Thermo King truck refrigeration
+FDXF||Largest US less-than-truckload carrier, spun off from an overnight delivery giant in 2026
+JBHT||Arkansas trucking company that pioneered moving containers by rail with intermodal service
+ODFL||Less-than-truckload carrier from North Carolina prized for industry-leading margins and on-time service
+EME||Electrical and mechanical contractor that wires and cools data centers, plants and offices
+FIX||Houston-based mechanical contractor that installs heating, cooling and modular systems, booming on data center work
+J||Engineering and consulting firm that designs water, transport and advanced manufacturing facilities
+PWR||Builds and repairs electric transmission lines and other grid infrastructure
+CAT|1|Makes yellow bulldozers, excavators, mining trucks and large generators
+CMI||Makes diesel and natural gas engines for heavy trucks, plus power generators
+PCAR||Builds Kenworth and Peterbilt heavy trucks
+WAB||Makes freight locomotives and train braking systems
+BR||Handles proxy voting, shareholder mailings and back-office processing for brokerages
+CPRT||Runs online auctions of wrecked and salvage vehicles, mostly for insurers
+CTAS||Rents and launders work uniforms and supplies restrooms, mats and first aid kits
+LDOS|AD|IT and engineering contractor to the Pentagon and federal agencies, once part of SAIC
+AME||Acquisitive maker of electronic instruments and electromechanical devices for niche industrial markets
+BE|A|Makes solid oxide fuel cells that generate on-site electricity for data centers and factories
+EMR||St. Louis automation company that sells valves, control systems and test software
+ETN|A|Power management company supplying electrical gear, switchgear and breakers to buildings, data centers and aircraft
+ROK||Milwaukee-based pure play in factory controls, known for the Allen-Bradley brand
+VRT|A|Provides power and liquid cooling systems for data centers
+ROL||Pest control company that owns Orkin
+RSG||Second-largest US trash hauler and landfill operator
+VLTO||Water testing and product labeling company spun off from Danaher
+WM|1|Largest trash collection and landfill operator in North America
+GEV|A|Makes gas turbines, wind turbines and grid equipment, spun off from a legendary conglomerate in 2024
+GNRC||Best known for home standby generators that kick in during power outages
+ADP|1|Giant payroll processor whose monthly jobs report moves markets
+PAYX||Provides payroll and HR services mainly to small businesses
+DD||Diversified materials maker behind Tyvek that spun off its electronics arm in 2025
+HON|1|Automation company selling building controls and industrial process technology after shedding its aerospace arm
+MMM|1|Makes Post-it notes, Scotch tape, abrasives and thousands of other products
+DOV||Diversified manufacturer of fuel pumps, refrigeration cases, product coding and biopharma components
+FTV||Owns Fluke test tools and other instrumentation brands; itself a Danaher spinoff
+GWW||Distributes maintenance and repair supplies to businesses, and owns the online seller Zoro
+HUBB||Makes utility and electrical components such as connectors, insulators and wiring devices
+IEX||Makes specialty pumps, flow meters and the Jaws of Life rescue tools
+IR||Makes industrial air compressors, blowers and vacuum systems
+ITW||Decentralized manufacturer known for its 80/20 approach, with welding, food equipment and auto parts units
+NDSN||Makes precision equipment that dispenses adhesives, coatings and sealants
+OTIS||World's largest maker and servicer of elevators and escalators
+PH||Leader in motion and control technology such as hydraulics, seals and aerospace systems
+PNR||Sells pool pumps, filters and other water treatment equipment
+SNA||Sells premium mechanics' tools from franchised vans that visit repair shops
+SWK||Tool maker behind DeWalt and Craftsman
+XYL||Water technology company making pumps, smart meters and treatment systems for utilities
+DAL|1|Atlanta-based airline, partner of American Express on hugely lucrative co-branded cards
+LUV|1|Dallas-based low-fare airline that flies only Boeing 737s
+UAL|1|Chicago-based global airline with hubs at O'Hare, Newark and San Francisco
+UBER|1|Ride-hailing app that also delivers restaurant meals and books freight
+CSX||Freight railroad serving the eastern US from headquarters in Jacksonville
+NSC||Atlanta-based freight railroad covering the eastern US that agreed to combine with a western rival
+UNP|1|Omaha-based freight railroad dominating the western two-thirds of the US
+EFX||Atlanta credit bureau that suffered a massive 2017 data breach
+VRSK||Supplies data and risk models used by property insurers to price policies
+FAST||Sells bolts, screws and factory supplies through on-site locations and vending machines
+FERG||Distributes plumbing, HVAC and waterworks supplies to contractors across North America
+URI||World's largest equipment rental company, from scissor lifts to excavators
+ABBV|1|Drugmaker behind Humira, Skyrizi, Rinvoq and Botox
+AMGN|1|Biotech pioneer from Thousand Oaks, California, with drugs such as Prolia, Enbrel and Repatha
+BIIB||Massachusetts biotech focused on multiple sclerosis and Alzheimer's treatments
+GILD||Dominates HIV treatment with Biktarvy and also developed remdesivir
+INCY||Delaware biotech best known for the blood cancer drug Jakafi
+MRNA|1|Messenger RNA pioneer known for its Spikevax COVID-19 vaccine
+REGN||Tarrytown, New York biotech behind Eylea and co-developer of Dupixent
+ROIV||Creates and funds subsidiaries, each called a "Vant," to develop overlooked drug candidates
+VRTX||Boston biotech that dominates cystic fibrosis treatment
+CAH||Ohio-based distributor of drugs and medical supplies such as gloves and gowns
+COR||Drug wholesaler formerly named AmerisourceBergen
+HSIC||Largest distributor of supplies to dentists' offices
+MCK||Largest US drug distributor, with a big oncology practice network, based in Texas
+ABT||Makes FreeStyle Libre glucose monitors, Similac formula and diagnostic tests
+BAX||Makes IV fluids, infusion pumps and hospital beds
+BDX||Makes syringes, catheters and other hospital consumables by the billions
+BSX||Makes stents, the Watchman heart implant and Farapulse ablation devices
+DXCM||Specialist in continuous glucose monitors such as the G7 and Stelo
+EW||Pioneer of heart valves replaced through a catheter instead of open surgery
+GEHC|A|Makes MRI, CT and ultrasound machines, spun off from a conglomerate in 2023
+IDXX||Sells diagnostic tests and lab services to veterinarians
+ISRG|A|Makes the da Vinci robot used in minimally invasive operations
+MDT||Irish-domiciled device giant that commercialized the first battery-powered wearable pacemaker
+PODD||Makes the Omnipod tubeless insulin pump
+RMD||Makes CPAP machines and masks for sleep apnea
+RVTY||Life science and diagnostics company that took this name after PerkinElmer sold off its other half
+STE||Provides sterilization equipment and services to hospitals and device makers
+SYK||Makes orthopedic implants, hospital equipment and the Mako robotic arm for joint replacement
+ZBH||Specialist in artificial knees and hips, based in Warsaw, Indiana
+HCA||Largest for-profit hospital operator in the US, based in Nashville
+UHS||Runs acute care hospitals and a large chain of behavioral health facilities
+CI||Health insurer that owns pharmacy benefit manager Express Scripts
+CVS|1|Drugstore chain that also owns insurer Aetna and Caremark
+DGX||Medical testing lab chain based in New Jersey
+DVA||Runs kidney dialysis clinics; Berkshire Hathaway has been its biggest shareholder
+LH||Medical testing lab chain based in Burlington, North Carolina
+ALGN||Makes Invisalign clear teeth aligners
+COO||Makes contact lenses and women's health and fertility products
+WST||Makes the stoppers, seals and plungers used in injectable drug packaging
+SOLV||Health care business spun off from 3M in 2024, selling wound care and medical software
+VEEV|AS|Cloud software for drugmakers, covering clinical trials and sales teams
+A||Lab instruments maker spun off from Hewlett-Packard in 1999
+CRL||Contract research firm that supplies lab animals and runs preclinical drug safety studies
+DHR||Life sciences and diagnostics group, owner of Cytiva, Beckman Coulter and Cepheid, famed for its continuous improvement system
+ILMN||Dominant maker of DNA sequencing machines
+IQV||Runs clinical trials for drugmakers and sells prescription data; formed from Quintiles and IMS
+MTD||Makes precision lab balances and industrial scales
+TMO||World's largest supplier of lab instruments, reagents and research services
+WAT||Specialist in liquid chromatography and mass spectrometry that merged with a Becton Dickinson unit
+CNC||Largest Medicaid managed care insurer
+ELV||Insurer that operates Blue Cross plans in 14 states, formerly called Anthem
+HUM||Louisville insurer focused on Medicare Advantage
+UNH|1|Largest US health insurer, which also owns Optum
+BMY||Drugmaker behind Eliquis (shared with Pfizer) and Opdivo
+JNJ|1|Sells pharmaceuticals and medical devices after spinning off Band-Aid and Tylenol
+LLY|1|Indianapolis drugmaker behind Mounjaro and Zepbound
+MRK|1|Maker of Keytruda, one of the world's best-selling cancer drugs, and the Gardasil vaccine
+PFE|1|New York drugmaker behind Viagra, Paxlovid and a COVID-19 vaccine developed with BioNTech
+VTRS||Generics company formed by merging Mylan with Upjohn
+ZTS||World's largest animal health company, a Pfizer spinoff
+ADBE|1A|Makes Photoshop, Illustrator, Acrobat and the Firefly image generator
+ADSK|A|Makes AutoCAD, Revit and other design software for architects and engineers
+CDNS|A|Sells software for designing chips; its name also means a musical closing phrase
+CRM|1A|Pioneer of cloud customer relationship software; owns Slack and Tableau
+DDOG|A|Cloud monitoring platform that tracks servers, apps and logs in one dashboard, with a canine mascot
+FICO|A|Produces the credit score most US lenders use
+INTU|1A|Owns TurboTax, QuickBooks, Credit Karma and Mailchimp
+OKTA|AY|Manages logins and single sign-on for companies
+ORCL|1A|Database software giant turned AI cloud infrastructure provider, co-founded by Larry Ellison
+PLTR|1AD|Data analytics software for governments and businesses, with platforms named Gotham, Foundry and AIP
+PTC|A|Makes Creo CAD and Windchill product lifecycle software for manufacturers
+SNPS|A|Chip design software leader that acquired simulation company Ansys
+TRMB||Positioning technology and software for construction, surveying and trucking
+TYL||Sells software to local governments, courts and schools
+WDAY|A|Cloud software for human resources and finance departments
+ANET|A|Makes high-speed Ethernet switches for cloud and AI data centers
+CIEN|A|Makes optical networking gear that moves data over fiber
+CSCO|1AY|World's biggest seller of network routers and switches; owns Webex and Splunk
+FFIV|Y|Known for BIG-IP load balancers that deliver and secure applications
+LITE|A|Makes lasers and optical components for data center links, split from JDS Uniphase
+MSI||Sells two-way radios, video security and 911 software to police and fire departments
+APH|A|Makes electrical and fiber connectors, cables and sensors used in nearly everything
+COHR|A|Laser and optical transceiver maker that took its name after II-VI bought it
+GLW|A|Makes Gorilla Glass and optical fiber
+KEYS||Electronic test and measurement company spun out of Agilent
+ROP|S|Serial acquirer of niche vertical software businesses
+TDY|D|Makes digital imaging sensors, instruments and thermal cameras, including FLIR
+ZBRA||Makes barcode scanners, label printers and rugged handheld computers
+FLEX|A|Contract electronics manufacturer once known by a longer name, with major data center power business
+JBL|A|Florida-based contract manufacturer that builds electronics for other brands
+TEL||Makes connectors and sensors, especially for cars; once part of Tyco
+ACN|1A|Dublin-based consulting and IT outsourcing giant that split from Arthur Andersen
+CTSH|A|IT outsourcing company from New Jersey with most of its staff in India
+IBM|1AS|Big Blue: mainframes, Red Hat hybrid cloud, consulting and watsonx
+IT||Research firm known for its Magic Quadrant technology rankings
+AKAM|Y|Content delivery network that speeds up websites and blocks cyberattacks
+GDDY|S|Largest domain name registrar, catering to small business websites
+VRSN||Runs the registry for .com and .net domain names
+AMAT|A|Largest US maker of chipmaking equipment, strong in deposition
+KLAC|A|Makes inspection and metrology tools that find defects on chip wafers
+LRCX|A|Leader in etch equipment used to carve chips
+Q|A|Supplies materials for chipmaking and circuit boards; spun off from DuPont in 2025
+TER|A|Makes automatic test equipment for chips and owns Universal Robots
+ADI||Boston-area maker of chips that convert real-world signals such as sound and temperature into data; bought Maxim
+AMD|1A|Lisa Su's chipmaker: Ryzen and EPYC processors plus Instinct AI accelerators
+AVGO|1A|Designs custom AI chips and networking silicon, and owns VMware
+FSLR||Largest US maker of photovoltaic panels, using cadmium telluride thin film
+INTC|1A|Santa Clara maker of x86 processors that is also trying to build a foundry business
+MCHP||Arizona maker of microcontrollers and analog chips
+MPWR|A|Designs compact power management chips used in AI servers and cars
+MRVL|A|Designs data center networking, optical and custom AI chips
+MU|1A|Boise-based maker of DRAM and high-bandwidth memory
+NVDA|1A|Its GPUs and CUDA software power most of the AI boom
+NXPI||Dutch maker of automotive chips, once part of Philips
+ON||Makes power and image sensor chips for electric cars, including silicon carbide
+QCOM|1A|Designs Snapdragon phone chips and licenses wireless patents
+SWKS||Makes radio frequency chips for smartphones, with Apple as its biggest customer
+TXN|1|Dallas analog chipmaker also known for school calculators
+CRWD|1AY|Cloud-based endpoint security company with the Falcon platform, whose bad update caused a 2024 global outage
+FTNT|AY|Makes FortiGate firewalls with custom security chips
+GEN|Y|Owns consumer security brands Norton, LifeLock and Avast
+MSFT|1A|Makes Windows, Office and Azure, and is a major backer of OpenAI
+NOW|A|Cloud platform that automates IT help desks and corporate workflows
+PANW|1AY|Largest pure-play cybersecurity company; bought identity firm CyberArk
+TWLO|A|Lets developers add texts, calls and email to apps through APIs
+CDW||Resells computers, software and IT services to businesses, schools and government
+AAPL|1A|Makes the iPhone, Mac, iPad and Watch
+DELL|1A|Texas maker of PCs and AI servers, led by its founder
+HPE|A|Corporate server half of the 2015 split of a Silicon Valley icon; bought Juniper Networks
+HPQ|1|Printer and PC half of the 2015 split of a Silicon Valley icon
+NTAP|A|Data storage and management company known for its ONTAP software
+P|A|All-flash data storage company formerly named Pure Storage
+SMCI|A|San Jose builder of high-density, liquid-cooled AI servers
+SNDK|A|Flash memory maker spun off from Western Digital in 2025
+STX|A|Hard drive maker, domiciled in Ireland, pushing heat-assisted recording
+WDC|A|Hard drive maker that spun off its flash memory business
+AMP||Financial advice and asset management firm spun off from American Express
+APO||Alternative asset manager strong in private credit; owns annuity provider Athene
+ARES||Los Angeles alternative asset manager best known for private credit
+BEN||Mutual fund company that trades under its namesake Founding Father's first name
+BLK|1|World's largest asset manager and owner of iShares ETFs
+BNY||World's largest custody bank, founded by Alexander Hamilton
+BX|1|World's largest alternative asset manager, led by co-founder Stephen Schwarzman
+IVZ||Asset manager behind the QQQ ETF
+KKR||Private equity firm made famous by the RJR Nabisco buyout
+NTRS||Chicago custody bank and wealth manager
+STT||Boston custody bank that launched SPY, the first US ETF
+TROW||Baltimore mutual fund manager known for retirement funds
+RKT||Detroit-based online mortgage lender that bought Redfin and Mr. Cooper
+AXP|1|Issues charge and credit cards to affluent customers and runs its own payment network
+COF|1|Credit card bank that asks "What's in your wallet?" and bought Discover
+SYF||Largest issuer of US store credit cards, spun off from GE
+BAC|1|Charlotte-based megabank, owner of Merrill Lynch
+C|1|New York megabank run by Jane Fraser, known for its global corporate network
+JPM|1|Largest US bank by assets, long led by Jamie Dimon
+PNC||Pittsburgh-based bank, one of the largest in the US
+TFC||Charlotte bank created by the merger of BB&T and SunTrust
+USB||Minneapolis-based parent of one of the largest regional banks in the US, strong in payments
+WFC|1|San Francisco-founded bank with a stagecoach logo
+CBOE||Runs the largest US options exchange and owns the VIX index
+CME||Chicago futures exchange for interest rates, commodities and equity indexes
+COIN|1|Largest US cryptocurrency exchange
+FDS||Provides financial data terminals and analytics to analysts, based in Connecticut
+ICE||Owns the NYSE and major energy futures markets
+MCO||Bond rating agency in which Berkshire Hathaway is a major shareholder
+MSCI||Creates global stock indexes tracked by funds, such as EAFE and Emerging Markets
+NDAQ|1|Operates the tech-heavy US stock exchange and sells market technology
+SPGI||Credit rating agency and majority owner of the leading US large-cap index business
+AJG||Insurance broker from Rolling Meadows, Illinois, that grows by buying small brokers
+AON||Dublin-based insurance broker and once shirt sponsor of Manchester United
+BRO||Florida-based insurance broker with a cheetah logo
+ERIE||Manages a Pennsylvania-based auto and home insurance exchange for a fee
+MRSH||World's largest insurance broker, also owner of Mercer and Oliver Wyman
+WTW||London-based insurance broker and benefits consultant whose sale to Aon was blocked in 2021
+GS|1|Elite Wall Street investment bank led by David Solomon
+HOOD|1|Commission-free trading app popular with young investors
+IBKR||Low-cost electronic broker for active global traders, founded by Thomas Peterffy
+MS|1|Investment bank with a huge wealth business; owns E*Trade
+RJF||Florida wealth manager and investment bank whose name is on the Tampa Bay Buccaneers' stadium
+SCHW|1|Largest US discount broker, which absorbed TD Ameritrade
+AFL|1|Sells supplemental insurance in the US and Japan with a duck mascot
+GL||Sells insurance to middle-income families; its name is on the Texas Rangers' ballpark
+MET||New York life insurer and benefits provider that once used Snoopy in its ads
+PFG||Des Moines-based retirement plan and asset management company
+PRU||Newark life insurer with the Rock of Gibraltar logo
+BRK.B|1|Warren Buffett's conglomerate: GEICO, BNSF, See's Candies and a giant stock portfolio
+AIG|1|Insurer rescued by the US government in 2008
+AIZ||Sells phone protection plans and lender-placed home insurance
+L||Tisch family holding company that owns CNA Financial, pipelines and hotels
+ACGL||Bermuda-based specialty insurer, reinsurer and mortgage insurer
+ALL|1|Home and auto insurer that says you're in good hands
+CB||World's largest publicly traded property and casualty insurer, based in Zurich
+CINF||Ohio property insurer that sells through independent agents and has raised dividends for over 60 years
+HIG||Connecticut insurer with a stag logo, strong in small business coverage
+PGR|1|Auto insurer whose ads star Flo
+TRV||Business and home insurer with a red umbrella logo and a place in the Dow
+WRB||Connecticut specialty commercial insurer built from many separate operating units
+CFG||Providence, Rhode Island bank formerly owned by Royal Bank of Scotland
+FITB||Cincinnati bank with a fraction in its name; bought Comerica
+HBAN||Columbus, Ohio bank and big auto and small business lender
+KEY||Cleveland-based regional bank
+MTB||Buffalo-based regional bank whose name is on the Baltimore Ravens' stadium
+RF||Birmingham, Alabama-based bank serving the South
+EG||Bermuda-based reinsurer that insures other insurers against catastrophes
+CPAY||Business payments and fuel card company formerly called Fleetcor
+FIS||Jacksonville provider of core processing technology to banks
+FISV||Bank and merchant technology company behind the Clover point-of-sale system
+GPN||Atlanta merchant payment processor that bought Worldpay
+JKHY||Missouri provider of core processing software to community banks and credit unions
+MA|1|Second-largest global card network, with two overlapping circles as its logo
+PYPL|1|Digital payments pioneer that owns Venmo
+V|1|World's largest card payment network
+XYZ|1|Owner of Square, Cash App and Afterpay, led by Jack Dorsey
+DOW||Michigan maker of plastics and chemicals such as polyethylene, left after a three-way breakup in 2019
+CRH||Irish-founded supplier of cement, asphalt and aggregates, now mostly a US business
+MLM||Raleigh, North Carolina supplier of crushed stone, sand and gravel
+VMC||Largest US producer of construction aggregates, from Birmingham, Alabama
+FCX||Copper giant that runs the Grasberg mine in Indonesia
+CF||Leading North American maker of nitrogen fertilizer and ammonia
+NEM||World's largest gold miner
+APD||Pennsylvania industrial gas company that made big bets on hydrogen
+LIN||World's largest industrial gas company, formed with Praxair
+BALL||World's largest aluminum can maker, once famous for mason jars
+AMCR||Flexible and rigid plastic packaging maker that merged with Berry Global
+AVY||Makes labels, adhesives and RFID tags
+IP||Memphis box and packaging maker that bought DS Smith
+PKG||Illinois maker of containerboard and corrugated boxes
+SW||Irish-American box maker formed by a 2024 merger
+ALB||World's largest lithium producer
+ECL||Provides water treatment, cleaning and sanitizing chemicals to restaurants and hospitals
+IFF||Makes scents, tastes and food ingredients
+LYB||Houston-run plastics and refining chemicals company and licensor of polypropylene technology
+PPG||Pittsburgh maker of paints and industrial coatings that started in glass
+SHW|1|Paint maker with thousands of its own stores and a "Cover the Earth" logo
+NUE||Largest US steelmaker, using scrap-fed electric arc furnaces, from Charlotte
+STLD||Indiana steelmaker using electric arc furnaces, also moving into aluminum
+ROST||Off-price clothing chain with the slogan "Dress for Less"
+TJX||Off-price retailer behind T.J. Maxx, Marshalls and HomeGoods
+LULU|1|Vancouver seller of premium yoga pants
+NKE|1|World's largest athletic shoe company, home of the Swoosh and Air Jordan
+RL||Preppy fashion house with a polo player logo
+TPR||Owner of Coach and Kate Spade
+F|1|Maker of the F-150, still controlled by its founding family
+GM|1|Detroit maker of Chevrolet, Cadillac, Buick and GMC
+TSLA|1A|Electric car maker led by Elon Musk that also builds batteries and humanoid robots
+APTV||Supplies cars with sensors, software and electrical architecture; formerly part of Delphi
+AZO||Memphis auto parts chain known for massive share buybacks
+CVNA||Sells used cars online and through car vending machines
+ORLY||Auto parts chain from Springfield, Missouri, with a much-sung jingle
+AMZN|1AS|E-commerce leader that also runs AWS, the biggest cloud provider
+EBAY|1|Online marketplace that started with auctions
+LVS||Casino operator now focused entirely on Macau and Singapore
+MGM||Operates the Bellagio, Mandalay Bay and Aria casinos in Las Vegas
+WYNN||Luxury casino operator in Las Vegas, Macau and near Boston
+BBY|1|Largest US consumer electronics chain, home of the Geek Squad
+GRMN||Makes GPS watches, avionics and marine navigation gear
+GPC||Atlanta distributor behind the NAPA brand for car repair
+DECK||Owner of Ugg boots and Hoka running shoes
+HD|1|Largest home improvement retailer, with orange aprons
+LOW|1|Second-largest home improvement retailer, with a blue logo
+DHI||Largest US homebuilder by volume, from Texas
+LEN||Miami-based homebuilder that keeps land off its books
+NVR||Builder of Ryan Homes whose share price runs in the thousands
+PHM||Atlanta homebuilder that owns Del Webb retirement communities
+WSM||Owner of Pottery Barn and West Elm
+ABNB|1|Platform for booking stays in other people's homes
+BKNG|1|World's largest online travel company, owner of Priceline, Kayak and OpenTable
+CCL|1|World's largest cruise company, owner of Princess and Holland America
+EXPE||Owner of Hotels.com and Vrbo
+HLT|1|Hotel franchisor behind Hampton, DoubleTree and Waldorf Astoria
+MAR|1|World's largest hotel company, owner of Ritz-Carlton, Sheraton and the Bonvoy program
+NCLH||Introduced "freestyle" vacations at sea and owns Oceania and Regent
+RCL||Cruise line behind Icon of the Seas and Celebrity
+SN||Maker of the Ninja blender and Shark vacuum
+HAS||Maker of Monopoly, Transformers and Magic: The Gathering
+TSCO||Largest US chain of rural lifestyle and farm stores
+ULTA||Largest US cosmetics specialty retailer, mixing drugstore and prestige brands with salons
+CMG|1|Fast-casual chain known for made-to-order burritos and bowls
+DPZ|1|World's largest pizza company by sales
+DRI||Owner of Olive Garden and LongHorn Steakhouse
+MCD|1|World's largest fast-food company, home of the Big Mac
+SBUX|1|World's largest coffeehouse chain, based in Seattle
+YUM||Owner of KFC and Taco Bell
+DASH|1|Largest US food delivery app
+AEP||Columbus, Ohio utility with the largest electricity transmission network in the US
+CEG|A|Largest US nuclear plant operator; restarting Three Mile Island Unit 1 for Microsoft
+DUK|1|Charlotte-based utility serving the Carolinas, Florida and the Midwest
+EIX||Parent of Southern California's big investor-owned electric utility, based in Rosemead
+ES||New England's largest energy delivery utility
+ETR||New Orleans-based electric utility serving Louisiana, Arkansas, Mississippi and Texas
+EVRG||Electric utility for Kansas and western Missouri
+EXC||Chicago-based parent of ComEd and PECO, delivering power but no longer generating it
+FE||Akron, Ohio utility tied to a bribery scandal over a nuclear bailout
+LNT||Madison, Wisconsin utility serving Iowa and Wisconsin
+PEG||New Jersey's largest electric and gas utility
+PPL||Allentown utility serving Pennsylvania, Kentucky and Rhode Island
+SO||Atlanta-based parent of Georgia Power, which built the Vogtle nuclear reactors
+VST|A|Texas competitive power producer and retailer that owns the Comanche Peak nuclear plant
+WEC||Milwaukee-based electric and gas utility
+ATO||Dallas-based, the largest US utility that only distributes natural gas
+NRG||Houston competitive power company that bought smart-home firm Vivint
+AEE||St. Louis-based utility serving Missouri and Illinois
+CMS||Michigan electric and gas utility serving most of the state's Lower Peninsula
+CNP||Houston's electric delivery utility, criticized after Hurricane Beryl
+D||Virginia utility that powers the world's largest data center market and built a big offshore wind farm
+DTE||Detroit-based electric and gas utility
+ED||New York City's electric, gas and steam utility
+NEE||Florida Power & Light parent and one of the world's largest wind and solar generators
+NI||Indiana-based gas and electric utility behind the Columbia Gas brand
+PCG||Northern California utility that went bankrupt over wildfire liabilities
+PNW||Parent of Arizona Public Service
+SRE||San Diego-based owner of SoCalGas and SDG&E with a big Texas grid stake
+XEL||Minneapolis-based utility serving eight states including Minnesota and Colorado
+AWK||Largest investor-owned water and wastewater utility in the US
+APP|1AS|Runs the Axon AI engine that places ads in mobile games
+OMC||Advertising giant that absorbed Interpublic; owns BBDO and TBWA
+FOX||Non-tabloid Murdoch TV company (voting shares): cable news, broadcast network, Tubi and NFL games
+FOXA||Murdoch-controlled TV company: top cable news channel, broadcast network, Tubi and NFL games
+CHTR||Sells cable internet and TV under the Spectrum brand
+CMCSA|1|Philadelphia cable giant behind Xfinity, NBCUniversal and Universal theme parks
+T|1|Dallas telecom descended from Ma Bell that bought and then shed WarnerMedia
+VZ|1|New York telecom with one of the largest US wireless networks; bought Frontier
+TTWO|1|Publisher of Grand Theft Auto, NBA 2K and Zynga mobile games
+GOOG|1AS|Parent of Google, YouTube and Waymo (non-voting shares)
+GOOGL|1AS|Parent of the top search engine, YouTube, Waymo and the Gemini AI models
+META|1A|Owner of Facebook, Instagram and WhatsApp
+RDDT|1A|Runs a network of user-moderated discussion forums and licenses their content to AI firms
+DIS|1|Owner of Marvel, Pixar, Star Wars, ESPN and theme parks with a famous mouse
+LYV||Concert promoter that owns Ticketmaster
+NFLX|1A|Largest subscription video streaming service, which began by mailing DVDs
+SKYD||Media company owning CBS, Paramount and Warner Bros. after a 2026 takeover, led by David Ellison
+TKO||Owner of UFC and WWE
+NWS||Murdoch publisher of The Wall Street Journal and HarperCollins (voting shares)
+NWSA||Murdoch-controlled publisher of The Wall Street Journal and HarperCollins
+ECHO||Owner of Dish Network, Sling TV, Boost Mobile and Hughes
+TMUS|1|Magenta-branded wireless carrier that bought Sprint
+ADM||Chicago agribusiness that processes corn and oilseeds into food ingredients and ethanol
+BG||Oilseed processor and grain trader that bought Viterra
+VYLR||Seed and genetics company behind the Pioneer brand, spun off from Corteva in 2026
+COST|1|Membership warehouse club with Kirkland products and a $1.50 hot dog combo
+DG||Tennessee chain of more than 20,000 small-town discount stores
+DLTR||Discount chain once known for pricing everything at $1; sold Family Dollar
+TGT|1|Minneapolis big-box retailer with a bullseye logo
+WMT|1|World's largest retailer by sales, based in Bentonville, Arkansas
+BF.B||Louisville maker of Jack Daniel's whiskey
+STZ||Sells Modelo and Corona beer in the US
+SYY||Largest US foodservice distributor, supplying restaurants and cafeterias
+CASY||Midwestern convenience store chain famous for its pizza
+KR|1|Largest traditional US supermarket operator, from Cincinnati
+CHD||Maker of Arm & Hammer baking soda, OxiClean and Trojan
+CL||World leader in toothpaste, also owner of Hill's pet food
+CLX||Bleach maker that also owns Glad, Hidden Valley and Brita
+KMB||Maker of Huggies, Kleenex and Scott
+GIS||Maker of Cheerios, Pillsbury dough and Blue Buffalo
+HRL||Minnesota maker of Spam and Skippy
+HSY|1|Pennsylvania chocolate maker of Reese's and Kisses
+KHC||Maker of the leading ketchup and boxed mac and cheese, created by a Buffett-backed merger
+MDLZ||Maker of Oreo, Ritz and Cadbury, split from Kraft
+MKC||World's leading spice seller, also owner of French's and Frank's RedHot
+SJM||Ohio maker of jams, Folgers coffee, Jif and Hostess snacks
+TSN||Largest US meat processor, covering chicken, beef and pork
+EL||Prestige beauty company that owns MAC and Clinique
+PG|1|Maker of Tide, Pampers, Gillette and Crest
+KDP||Seller of single-serve coffee pods and a 23-flavor soda
+KO|1|World's largest soft drink company, also owner of Sprite and Fanta
+MNST||Energy drink company with a green claw logo
+PEP|1|Soda maker that also owns Frito-Lay, Gatorade and Quaker
+MO||Sells Marlboro cigarettes in the US
+PM||Sells Marlboro outside the US, along with IQOS and Zyn
+DLR|A|Large global data center landlord based in Austin
+EQIX|A|Largest data center interconnection company, structured as a real estate trust
+DOC||Owns medical office buildings and lab space; merged with Physicians Realty
+VTR||Chicago-based owner of senior housing and medical buildings
+WELL||Toledo-based owner of senior housing, the largest health care real estate trust
+HST||Largest lodging real estate trust, owner of many Marriott- and Hyatt-branded properties
+VICI||Landlord of Caesars Palace and the Venetian
+PLD||World's largest warehouse landlord
+CPT||Houston-based owner of Sun Belt apartment communities
+ESS||Owner of West Coast apartments in California and Seattle
+MAA||Memphis-area landlord of rental homes in complexes across the Sun Belt
+UDR||Colorado apartment landlord whose three-letter name once meant United Dominion Realty
+VMRK||Apartment giant created in 2026 when AvalonBay combined with another big landlord
+BXP||Owner of premier office towers in Boston, New York and San Francisco
+IRM|A|Stores companies' paper records in warehouses and also runs data centers
+CBRE||World's largest commercial real estate services firm
+CSGP||Commercial property data company that also owns Apartments.com
+FRT||Maryland shopping center owner with the longest dividend growth streak among REITs
+KIM||Large owner of open-air, grocery-anchored shopping centers, from Jericho, New York
+O||Landlord to drugstores and convenience chains that calls itself "The Monthly Dividend Company"
+REG||Florida-based owner of grocery-anchored neighborhood shopping plazas
+SPG||Largest US mall owner, from Indianapolis
+EXR||Utah-based self-service rental unit landlord with more US locations than any rival
+PSA||Rents out self-service units with orange doors
+INVH||Largest US owner of single-family rental houses
+AMT||Largest global owner of cell towers
+CCI||Houston cell tower owner that sold its fiber business to focus on US towers
+SBAC||Boca Raton-based cell tower owner in the US and Latin America
+WY||Largest private owner of timberland in the US
+CVX|1|Oil major that bought Hess, moving from California to Houston
+XOM|1|Largest US oil company, which bought Pioneer Natural Resources
+BKR||Oilfield services and gas turbine company partly shed by GE
+HAL|1|Oilfield services company known for fracking and once led by Dick Cheney
+SLB||World's largest oilfield services company
+APA||Houston oil producer active in the Permian, Egypt and Suriname
+COP||Largest US independent oil and gas producer; bought Marathon Oil
+DVN||Shale producer with Oklahoma roots that merged with Coterra
+EOG||Houston shale producer that was once part of Enron
+EQT||Pittsburgh-based Appalachian natural gas producer and pipeline owner
+EXE||Largest US natural gas producer, formed by Chesapeake and Southwestern
+FANG||Midland, Texas oil producer focused purely on the Permian Basin
+OXY||Oil producer in which Berkshire Hathaway holds a big stake; bought Anadarko
+TPL||Landowner that collects royalties and water fees on vast West Texas acreage
+MPC||Largest US oil refiner, from Findlay, Ohio
+PSX||Refining, pipelines and chemicals company spun off from ConocoPhillips
+VLO||San Antonio-based oil refiner and major renewable diesel producer
+KMI||Houston pipeline operator that moves a large share of US natural gas
+LNG||Largest US exporter of liquefied natural gas
+OKE||Tulsa pipeline company focused on natural gas liquids; bought Magellan
+TRGP||Permian-focused natural gas gathering and processing company
+WMB||Tulsa pipeline company that runs the Transco natural gas system

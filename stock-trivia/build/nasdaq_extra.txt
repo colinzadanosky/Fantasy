@@ -1,0 +1,102 @@
+ASML|1A|Information Technology|Semiconductor Materials & Equipment|ASML|Dutch company with a monopoly on extreme ultraviolet lithography machines
+ARM|1A|Information Technology|Semiconductors|Arm Holdings|British designer of the processor architecture inside nearly every smartphone
+PDD|1|Consumer Discretionary|Broadline Retail|PDD Holdings|Chinese e-commerce group behind Pinduoduo and Temu
+JD||Consumer Discretionary|Broadline Retail|JD.com|Chinese online retailer that runs its own nationwide delivery network
+MELI||Consumer Discretionary|Broadline Retail|MercadoLibre|Latin America's leading online marketplace and payments company
+BIDU|A|Communication Services|Interactive Media & Services|Baidu|China's leading search engine, also running robotaxis and the Ernie AI model
+NTES||Communication Services|Interactive Home Entertainment|NetEase|Chinese video game publisher that partners with Blizzard
+TCOM||Consumer Discretionary|Hotels, Resorts & Cruise Lines|Trip.com|China's largest online travel agency
+BILI||Communication Services|Interactive Media & Services|Bilibili|Chinese video site popular with anime and gaming fans
+LI||Consumer Discretionary|Automobile Manufacturers|Li Auto|Chinese maker of extended-range electric SUVs for families
+SHOP|1AS|Information Technology|Internet Services & Infrastructure|Shopify|Ottawa company whose software lets merchants run online stores
+TEAM|AS|Information Technology|Application Software|Atlassian|Australian-founded maker of Jira, Confluence and Trello
+ZS|AYS|Information Technology|Systems Software|Zscaler|Cloud security company built around zero trust network access
+MDB|AS|Information Technology|Systems Software|MongoDB|Maker of a popular document database for developers
+MSTR|1S|Information Technology|Application Software|Strategy|Business software firm turned largest corporate holder of Bitcoin, led by Michael Saylor
+TRI||Industrials|Research & Consulting Services|Thomson Reuters|Toronto company behind Westlaw legal research and a global news agency
+CCEP||Consumer Staples|Soft Drinks & Non-alcoholic Beverages|Coca-Cola Europacific Partners|Bottler of Coke products across Western Europe, Australia and Indonesia
+DUOL|1AS|Consumer Discretionary|Education Services|Duolingo|Language learning app with a pushy green owl
+LYFT|1|Industrials|Passenger Ground Transportation|Lyft|Second-largest US ride-hailing app, once known for pink mustaches
+RIVN|1|Consumer Discretionary|Automobile Manufacturers|Rivian|Maker of electric adventure trucks and Amazon delivery vans
+LCID||Consumer Discretionary|Automobile Manufacturers|Lucid Group|Saudi-backed maker of the Air luxury electric sedan
+SOFI|1|Financials|Consumer Finance|SoFi Technologies|Online bank that started by refinancing student loans
+AFRM||Financials|Transaction & Payment Processing Services|Affirm|Buy now, pay later lender founded by Max Levchin
+UPST|A|Financials|Consumer Finance|Upstart|Uses AI models to approve personal loans for partner banks
+DKNG|1|Consumer Discretionary|Casinos & Gaming|DraftKings|Boston sports betting company that began with daily fantasy contests
+PTON|1|Consumer Discretionary|Leisure Products|Peloton|Maker of connected exercise bikes and streaming workout classes
+ZM|1AS|Information Technology|Application Software|Zoom|Video meeting app that became a verb in 2020
+DOCU|S|Information Technology|Application Software|DocuSign|Leader in electronic signatures
+DBX|S|Information Technology|Application Software|Dropbox|Cloud file storage and sharing pioneer
+WIX|S|Information Technology|Internet Services & Infrastructure|Wix.com|Israeli drag-and-drop website builder
+MNDY|S|Information Technology|Application Software|monday.com|Israeli work management software with colorful boards, named after a weekday
+GTLB|AS|Information Technology|Systems Software|GitLab|All-remote company offering a platform for writing, testing and deploying code
+GRAB||Industrials|Passenger Ground Transportation|Grab|Southeast Asian super-app for rides, food and payments
+FUTU||Financials|Investment Banking & Brokerage|Futu Holdings|Hong Kong online broker behind the moomoo app
+ALNY||Health Care|Biotechnology|Alnylam Pharmaceuticals|Leader in RNA interference medicines
+BNTX||Health Care|Biotechnology|BioNTech|German biotech that co-developed a COVID-19 vaccine with Pfizer
+NBIX||Health Care|Biotechnology|Neurocrine Biosciences|San Diego biotech known for Ingrezza, a treatment for tardive dyskinesia
+INSM||Health Care|Biotechnology|Insmed|New Jersey biotech treating serious lung diseases, including with Brinsupri
+CRSP||Health Care|Biotechnology|CRISPR Therapeutics|Gene editing company behind Casgevy for sickle cell disease
+BMRN||Health Care|Biotechnology|BioMarin Pharmaceutical|Rare disease drugmaker known for Voxzogo, a dwarfism treatment
+EXEL||Health Care|Biotechnology|Exelixis|Bay Area cancer drugmaker known for Cabometyx
+TTD|AS|Communication Services|Advertising|The Trade Desk|Independent platform for buying digital ads programmatically
+POOL||Consumer Discretionary|Distributors|Pool Corporation|World's largest distributor of swimming supplies
+ENPH||Information Technology|Semiconductor Materials & Equipment|Enphase Energy|Maker of microinverters for home solar panels
+MTCH|1|Communication Services|Interactive Media & Services|Match Group|Owner of Tinder and Hinge
+CHKP|YS|Information Technology|Systems Software|Check Point Software|Israeli firewall pioneer
+ENTG||Information Technology|Semiconductor Materials & Equipment|Entegris|Supplies filters and ultra-pure materials for chipmaking
+MKSI||Information Technology|Semiconductor Materials & Equipment|MKS|Makes vacuum, laser and pressure control subsystems for chip tools
+CRDO|A|Information Technology|Semiconductors|Credo Technology|Maker of active electrical cables for AI clusters
+ALAB|A|Information Technology|Semiconductors|Astera Labs|Connectivity chips that link GPUs and memory in AI servers
+NBIS|A|Information Technology|Internet Services & Infrastructure|Nebius|Amsterdam AI cloud company spun out of Yandex
+CRWV|1A|Information Technology|Internet Services & Infrastructure|CoreWeave|Cloud provider renting out Nvidia GPUs, which began as a crypto miner
+IREN|A|Information Technology|Internet Services & Infrastructure|IREN|Australian Bitcoin miner turned renewable-powered AI data center operator
+MARA||Financials|Investment Banking & Brokerage|MARA Holdings|One of the largest Bitcoin miners, formerly called Marathon Digital
+RIOT||Financials|Investment Banking & Brokerage|Riot Platforms|Bitcoin miner with huge facilities in Rockdale and Corsicana, Texas
+RKLB|1D|Industrials|Aerospace & Defense|Rocket Lab|Launches small satellites on its Electron vehicle, with roots in New Zealand
+ASTS|1|Communication Services|Wireless Telecommunication Services|AST SpaceMobile|Building satellites that connect directly to ordinary cell phones
+AVAV|D|Industrials|Aerospace & Defense|AeroVironment|Maker of Switchblade loitering munitions and small military drones
+KTOS|D|Industrials|Aerospace & Defense|Kratos Defense|Maker of target drones and the Valkyrie unmanned jet
+WING||Consumer Discretionary|Restaurants|Wingstop|Franchised chicken chain famous for its flavors and ranch
+TXRH||Consumer Discretionary|Restaurants|Texas Roadhouse|Kentucky-based steakhouse chain known for free rolls and line dancing
+CAKE||Consumer Discretionary|Restaurants|Cheesecake Factory|Restaurant chain with a famously enormous menu
+CROX|1|Consumer Discretionary|Footwear|Crocs|Colorado maker of foam clogs
+COLM||Consumer Discretionary|Apparel, Accessories & Luxury Goods|Columbia Sportswear|Portland, Oregon outdoor apparel company
+MAT|1|Consumer Discretionary|Leisure Products|Mattel|Maker of Barbie and Hot Wheels
+SIRI|1|Communication Services|Broadcasting|SiriusXM|Satellite radio company that also owns Pandora
+LOGI||Information Technology|Technology Hardware, Storage & Peripherals|Logitech|Swiss maker of computer mice, keyboards and webcams
+SAIA||Industrials|Cargo Ground Transportation|Saia|Georgia less-than-truckload carrier that has rapidly added terminals nationwide
+JBLU|1|Industrials|Passenger Airlines|JetBlue|New York airline known for free seatback TV and its failed bid for Spirit
+AAL|1|Industrials|Passenger Airlines|American Airlines|Fort Worth-based airline with one of the largest fleets in the world
+CAR||Industrials|Passenger Ground Transportation|Avis Budget Group|Car rental company that also owns Zipcar
+HTZ||Industrials|Passenger Ground Transportation|Hertz|Car rental company that went bankrupt in 2020 and made a costly bet on Teslas
+TLRY||Health Care|Pharmaceuticals|Tilray Brands|Canadian cannabis producer that also sells craft beer
+FRPT||Consumer Staples|Packaged Foods & Meats|Freshpet|Maker of refrigerated dog and cat food
+SFM||Consumer Staples|Food Retail|Sprouts Farmers Market|Phoenix grocery chain focused on natural and organic produce
+CELH||Consumer Staples|Soft Drinks & Non-alcoholic Beverages|Celsius Holdings|Fitness-focused energy drink company that bought Alani Nu
+BYND||Consumer Staples|Packaged Foods & Meats|Beyond Meat|Maker of plant-based burgers
+CPB|1|Consumer Staples|Packaged Foods & Meats|Campbell's|Soup maker that also owns Goldfish crackers and Rao's sauce
+OLLI||Consumer Discretionary|Broadline Retail|Ollie's Bargain Outlet|Closeout retailer whose slogan is "Good Stuff Cheap"
+FIVE||Consumer Discretionary|Other Specialty Retail|Five Below|Discount chain aimed at teens and tweens
+URBN||Consumer Discretionary|Apparel Retail|Urban Outfitters|Philadelphia retailer that owns Anthropologie and Free People
+CZR||Consumer Discretionary|Casinos & Gaming|Caesars Entertainment|Large US casino operator that owns Harrah's and the Flamingo
+WMG||Communication Services|Movies & Entertainment|Warner Music Group|Record company home to Atlantic Records
+EWBC||Financials|Regional Banks|East West Bancorp|California bank serving Chinese American customers and cross-border business
+ZION||Financials|Regional Banks|Zions Bancorporation|Salt Lake City bank with several western brands
+CG||Financials|Asset Management & Custody Banks|Carlyle Group|Washington, D.C. private equity firm
+LPLA||Financials|Investment Banking & Brokerage|LPL Financial|Supports the largest US network of independent financial advisors
+GFS|A|Information Technology|Semiconductors|GlobalFoundries|Contract chipmaker created from AMD's old factories
+LSCC||Information Technology|Semiconductors|Lattice Semiconductor|Oregon maker of small, low-power programmable chips
+RMBS|A|Information Technology|Semiconductors|Rambus|Memory interface chip and patent licensing company
+MANH|S|Information Technology|Application Software|Manhattan Associates|Atlanta maker of warehouse management software, oddly named for a New York borough
+NTNX|S|Information Technology|Systems Software|Nutanix|Hyperconverged infrastructure software seen as a VMware alternative
+WDFC||Consumer Staples|Household Products|WD-40 Company|San Diego seller of a famous blue and yellow can of lubricant
+TEM|A|Health Care|Life Sciences Tools & Services|Tempus AI|Chicago precision medicine company founded by Groupon's Eric Lefkofsky
+SOUN|AS|Information Technology|Application Software|SoundHound AI|Voice recognition company that powers in-car assistants and restaurant ordering
+PLUG||Industrials|Electrical Components & Equipment|Plug Power|New York hydrogen fuel cell company supplying warehouse forklifts
+RGTI||Information Technology|Technology Hardware, Storage & Peripherals|Rigetti Computing|Berkeley builder of quantum computers using superconducting qubits
+OPEN||Real Estate|Real Estate Services|Opendoor|Buys houses directly from sellers and flips them online
+CART||Consumer Staples|Food Retail|Instacart|Grocery delivery app whose legal name is Maplebear
+Z||Real Estate|Real Estate Services|Zillow|Home listing site famous for its Zestimate
+TTEK||Industrials|Research & Consulting Services|Tetra Tech|Water and environmental engineering consultancy from Pasadena
+VOD||Communication Services|Wireless Telecommunication Services|Vodafone|British mobile carrier operating across Europe and Africa

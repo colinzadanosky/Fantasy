@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ticker trivia</title>
+<meta name="claude:search" content="A stock ticker trivia game covering the S&P 500 and Nasdaq. Players race to name as many tickers as possible, fill in a sheet matching tickers to company names, answer changing twist rules such as Nasdaq-only, software or AI stocks, and learn what companies do in a multiple-choice quiz. Deep green trading-board look. Also: stock market quiz, ticker symbol game, company flashcards.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#06211d);--ink:light-dark(#0c1f1b,#eef6ee);--soft:light-dark(#50645e,#a5beb5);--line:light-dark(#cfdad5,#1f4a42);--field:light-dark(#fff,#0b2e28);--green:#00463c;--act:light-dark(#00463c,#e6f5c8);--onact:light-dark(#fff,#00352d);--lime:#e6f5c8;--good:light-dark(#e6f5c8,#1c5a45);--bad:light-dark(#b93219,#ff9684);--badbg:light-dark(#ffe6e0,#4b261f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:"Inter Tight",Inter,system-ui,sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}
+.band{padding:clamp(20px,3vw,40px) max(16px,calc((100vw - 1160px)/2))}
+@media(min-width:700px){.band{padding-inline:max(32px,calc((100vw - 1160px)/2))}}
+.green{background:var(--green);color:#fff}
+[hidden]{display:none!important}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;border-radius:6px;border:1px solid var(--line);background:none;padding:8px 16px}
+button.go{background:var(--act);color:var(--onact);border-color:var(--act);font-weight:600;padding-inline:26px}
+.green button{border-color:#ffffff66}.green button.go{background:var(--lime);color:#00352d;border-color:var(--lime)}
+button:hover{filter:brightness(1.08)}
+:focus-visible{outline:3px solid #ff6f59;outline-offset:2px}
+input[type=text],select{min-height:44px;width:100%;border:1px solid var(--line);border-radius:6px;background:var(--field);padding:8px 12px;font-size:16px}
+/* home board */
+.hero{display:grid;gap:24px}
+.hero h1{font-size:clamp(34px,6vw,52px)}
+.top{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:end}
+.top p{max-width:44ch;color:#d5e6df}
+#board{background:#002a24;border-radius:10px;padding:clamp(10px,2vw,20px);display:grid;gap:8px}
+#board button{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(8px,2vw,20px);border:0;padding:0;text-align:left;min-height:0;align-items:stretch;border-radius:5px}
+.flaps{display:flex;gap:3px}
+.flap{width:clamp(30px,6.4vw,58px);height:clamp(44px,8vw,72px);display:grid;place-items:center;border-radius:4px;font:700 clamp(24px,5vw,44px)/1 "Inter Tight",sans-serif;color:#fff;background:linear-gradient(#0f5f51 49%,#002a24 49% 51.5%,#0b5245 51.5%)}
+.name{display:flex;align-items:center;padding:4px clamp(10px,2vw,20px);border-radius:4px;background:#003a32;color:#a9cdc1;font-size:clamp(14px,2.2vw,20px);line-height:1.2}
+.shown .name{background:var(--lime);color:#00352d;font-weight:600}
+@media(prefers-reduced-motion:no-preference){.shown .name,.flap{animation:flip .28s ease-out}@keyframes flip{from{transform:rotateX(80deg)}}}
+/* modes */
+#modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));column-gap:56px}
+#modes form{border-top:2px solid var(--ink);padding:18px 0 36px;display:grid;grid-template-rows:auto auto 1fr auto;gap:14px}
+#modes h2{font-size:28px}
+#modes form>p{color:var(--soft);max-width:56ch}
+.opts{display:grid;gap:12px;align-content:start}
+fieldset{border:0;margin:0;padding:0}
+legend,.lab{font-size:14px;font-weight:600;padding:0;margin-bottom:5px;display:block}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg label{position:relative}
+.seg input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.seg span{display:grid;place-items:center;min-height:44px;min-width:44px;padding:6px 13px;border:1px solid var(--line);border-radius:6px;font-size:15px}
+.seg input:checked+span{background:var(--act);color:var(--onact);border-color:var(--act);font-weight:600}
+.seg input:focus-visible+span{outline:3px solid #ff6f59;outline-offset:2px}
+.start{display:flex;align-items:center;gap:16px}.start small{font-size:14px;color:var(--soft)}
+footer{color:var(--soft);font-size:14px;border-top:1px solid var(--line)}footer p{max-width:85ch}
+/* play */
+.hud{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px}
+.hud h1{font-size:22px;margin-right:auto}
+.hud .num{font-size:clamp(32px,6vw,46px);font-variant-numeric:tabular-nums}
+.hud small{display:block;font:500 13px/1.2 Inter,sans-serif;color:#c4dbd2}
+.low{color:#ff9a89}
+.ask{display:grid;gap:12px;margin-top:20px}
+.enter{display:flex;gap:8px}.enter button{flex:none}@media(max-width:480px){.enter button,.enter button.go{padding-inline:14px}}
+.enter input{font:700 clamp(24px,5vw,34px)/1.1 "Inter Tight",sans-serif;text-transform:uppercase;min-height:64px;background:#fff;color:#0c1f1b;border:0}
+.enter input::placeholder{text-transform:none;font-weight:500;color:#6a7f78}
+.msg{min-height:26px;font-weight:500}.msg.bad{color:#ffb3a6}.msg.ok{color:var(--lime)}
+.rule{font-size:clamp(28px,5vw,46px)}
+.bar{height:6px;background:#002a24;border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;background:var(--lime)}
+.got{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:0 24px;list-style:none;margin:0;padding:0}
+.got li{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px;align-items:baseline}
+.got b{min-width:58px;font-family:"Inter Tight",sans-serif;font-size:17px}.got span{color:var(--soft)}
+.empty{color:var(--soft)}
+/* sheet */
+#sheet{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:0 48px}
+.row{display:grid;grid-template-columns:minmax(76px,.3fr) minmax(0,1fr) 64px;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}
+.row.rev{grid-template-columns:minmax(0,1fr) 120px 64px}
+.row label{font:700 20px/1.15 "Inter Tight",sans-serif}.row.rev label{font-size:16px}
+.row button{padding:4px;font-size:14px;border-color:transparent;color:var(--soft);text-decoration:underline}
+.row.right input{background:var(--good);border-color:transparent;font-weight:600}
+.row.wrong input{background:var(--badbg);border-color:var(--bad)}
+.row.gave input{border-style:dashed;color:var(--soft)}
+.tools{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+/* learn */
+#q{font-size:clamp(24px,3.8vw,38px);line-height:1.18;max-width:30ch;margin-top:20px}
+#choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:10px}
+#choices button{text-align:left;display:grid;grid-template-columns:28px 1fr;align-items:center;font-size:18px;font-weight:600;min-height:64px;line-height:1.3}
+#choices.long button{font-size:16px;font-weight:500}
+#choices kbd{font:500 15px Inter;color:var(--soft)}
+#choices button.yes{background:var(--good);border-color:var(--act)}#choices button.no{background:var(--badbg);border-color:var(--bad)}
+#choices button:disabled{cursor:default;color:inherit}
+#fact{margin-top:24px;display:grid;gap:18px}
+#fact h2{font-size:26px}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px 24px;margin:0}dt{font-size:14px;color:var(--soft)}dd{margin:0;font-weight:600}
+.others{list-style:none;margin:0;padding:0}.others li{padding:9px 0;border-top:1px solid var(--line);max-width:90ch}
+/* results */
+#res h1{font-size:clamp(32px,6vw,52px)}#res .green p{margin-top:10px;color:#d5e6df;max-width:60ch}#res .tools{margin-top:20px}
+#body{display:grid;gap:36px}#body h2{font-size:24px;margin-bottom:12px}
+.sec{display:grid;grid-template-columns:minmax(110px,200px) 1fr 34px;gap:12px;align-items:center;padding:4px 0;font-size:15px}
+.sec i{display:block;height:16px;background:var(--act);border-radius:2px;min-width:2px}.sec b{text-align:right}
+</style>
+</head>
+<body>
+<main id="home">
+  <section class="band green hero">
+    <div class="top"><div><h1>Ticker trivia</h1></div><p>Tap a row to see who trades under that symbol, then pick a game below.</p><button type="button" id="deal">New board</button></div>
+    <div id="board"></div>
+  </section>
+  <section class="band" id="modes">
+    <form data-mode="blitz"><h2>Name them all</h2><p>Type as many ticker symbols as you can before the clock runs out.</p><div class="opts"></div><div class="start"><button class="go">Start the clock</button><small></small></div></form>
+    <form data-mode="sheet"><h2>Fill the sheet</h2><p>A page of tickers with blanks beside them. Write in every company. Small typos are forgiven.</p><div class="opts"></div><div class="start"><button class="go">Get a sheet</button><small></small></div></form>
+    <form data-mode="twist"><h2>Name them with a twist</h2><p>The rule keeps changing: Nasdaq only, now industrials, now software, now AI. Give three that fit to clear each twist. You have 30 seconds for each.</p><div class="opts"></div><div class="start"><button class="go">Start the twists</button><small></small></div></form>
+    <form data-mode="learn"><h2>Who does this?</h2><p>Read what a company does and pick its name. Every answer comes with facts about all four choices.</p><div class="opts"></div><div class="start"><button class="go">Start learning</button><small></small></div></form>
+  </section>
+  <footer class="band"><p id="about"></p></footer>
+</main>
+
+<main id="play" hidden>
+  <section class="band green">
+    <div class="hud"><h1 id="title"></h1><div><small id="scoreLab"></small><div class="num" id="score">0</div></div><div id="clockBox"><small>Time left</small><div class="num" id="clock"></div></div><button type="button" id="quit">End round</button></div>
+    <div class="ask" id="typing">
+      <div id="twistBox" hidden><p id="twistInfo"></p><h2 class="rule" id="rule"></h2><div class="bar" style="margin-top:14px"><i id="ruleBar"></i></div></div>
+      <form class="enter" id="enter"><input type="text" id="guess" aria-label="Ticker symbol" placeholder="Type a ticker" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" maxlength="80"><button class="go">Enter</button><button type="button" id="skip" hidden>Skip</button></form>
+      <p class="msg" id="msg" aria-live="polite"></p>
+    </div>
+    <h2 id="q" hidden></h2>
+  </section>
+  <section class="band">
+    <ul class="got" id="got"></ul>
+    <div id="sheetBox" hidden><div id="sheet"></div><div class="tools"><button type="button" class="go" id="finish">Finish and show answers</button></div></div>
+    <div id="learnBox" hidden><div id="choices"></div><div id="fact" aria-live="polite" hidden></div></div>
+  </section>
+</main>
+
+<main id="res" hidden>
+  <section class="band green"><h1 id="resHead"></h1><p id="resSub"></p><div class="tools"><button type="button" class="go" id="again">Play again</button><button type="button" id="drill" hidden>Practice the ones I missed</button><button type="button" id="back">All games</button></div></section>
+  <section class="band" id="body"></section>
+</main>
+
+<script src="data.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

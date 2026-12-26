@@ -1,0 +1,504 @@
+ticker,name,sector,industry,hq,founded,listing_host
+MMM,3M,Industrials,Industrial Conglomerates,"Saint Paul, Minnesota",1902,www.nyse.com
+AOS,A. O. Smith,Industrials,Building Products,"Milwaukee, Wisconsin",1916,www.nyse.com
+ABT,Abbott Laboratories,Health Care,Health Care Equipment,"North Chicago, Illinois",1888,www.nyse.com
+ABBV,AbbVie,Health Care,Biotechnology,"North Chicago, Illinois",2013 (1888),www.nyse.com
+ACN,Accenture,Information Technology,IT Consulting & Other Services,"Dublin, Ireland",1989,www.nyse.com
+ADBE,Adobe Inc.,Information Technology,Application Software,"San Jose, California",1982,www.nasdaq.com
+AMD,Advanced Micro Devices,Information Technology,Semiconductors,"Santa Clara, California",1969,www.nasdaq.com
+AFL,Aflac,Financials,Life & Health Insurance,"Columbus, Georgia",1955,www.nyse.com
+A,Agilent Technologies,Health Care,Life Sciences Tools & Services,"Santa Clara, California",1999,www.nyse.com
+APD,Air Products,Materials,Industrial Gases,"Upper Macungie Township, Pennsylvania",1940,www.nyse.com
+ABNB,Airbnb,Consumer Discretionary,"Hotels, Resorts & Cruise Lines","San Francisco, California",2008,www.nasdaq.com
+AKAM,Akamai Technologies,Information Technology,Internet Services & Infrastructure,"Cambridge, Massachusetts",1998,www.nasdaq.com
+ALB,Albemarle Corporation,Materials,Specialty Chemicals,"Charlotte, North Carolina",1994,www.nyse.com
+ALGN,Align Technology,Health Care,Health Care Supplies,"Tempe, Arizona",1997,www.nasdaq.com
+ALLE,Allegion,Industrials,Building Products,"Dublin, Ireland",1908,www.nyse.com
+LNT,Alliant Energy,Utilities,Electric Utilities,"Madison, Wisconsin",1917,www.nasdaq.com
+ALL,Allstate,Financials,Property & Casualty Insurance,"Northbrook, Illinois",1931,www.nyse.com
+GOOGL,Alphabet Inc. (Class A),Communication Services,Interactive Media & Services,"Mountain View, California",1998,www.nasdaq.com
+GOOG,Alphabet Inc. (Class C),Communication Services,Interactive Media & Services,"Mountain View, California",1998,www.nasdaq.com
+MO,Altria,Consumer Staples,Tobacco,"Richmond, Virginia",1985,www.nyse.com
+AMZN,Amazon,Consumer Discretionary,Broadline Retail,"Seattle, Washington",1994,www.nasdaq.com
+AMCR,Amcor,Materials,Paper & Plastic Packaging Products & Materials,"Warmley, Bristol, United Kingdom",2019 (1860),www.nyse.com
+AEE,Ameren,Utilities,Multi-Utilities,"St. Louis, Missouri",1902,www.nyse.com
+AEP,American Electric Power,Utilities,Electric Utilities,"Columbus, Ohio",1906,www.nasdaq.com
+AXP,American Express,Financials,Consumer Finance,"New York City, New York",1850,www.nyse.com
+AIG,American International Group,Financials,Multi-line Insurance,"New York City, New York",1919,www.nyse.com
+AMT,American Tower,Real Estate,Telecom Tower REITs,"Boston, Massachusetts",1995,www.nyse.com
+AWK,American Water Works,Utilities,Water Utilities,"Camden, New Jersey",1886,www.nyse.com
+AMP,Ameriprise Financial,Financials,Asset Management & Custody Banks,"Minneapolis, Minnesota",1894,www.nyse.com
+AME,Ametek,Industrials,Electrical Components & Equipment,"Berwyn, Pennsylvania",1930,www.nyse.com
+AMGN,Amgen,Health Care,Biotechnology,"Thousand Oaks, California",1980,www.nasdaq.com
+APH,Amphenol,Information Technology,Electronic Components,"Wallingford, Connecticut",1932,www.nyse.com
+ADI,Analog Devices,Information Technology,Semiconductors,"Wilmington, Massachusetts",1965,www.nasdaq.com
+AON,Aon plc,Financials,Insurance Brokers,"London, United Kingdom",1982 (1919),www.nyse.com
+APA,APA Corporation,Energy,Oil & Gas Exploration & Production,"Houston, Texas",1954,www.nasdaq.com
+APO,Apollo Global Management,Financials,Asset Management & Custody Banks,"New York City, New York",1990,www.nyse.com
+AAPL,Apple Inc.,Information Technology,"Technology Hardware, Storage & Peripherals","Cupertino, California",1977,www.nasdaq.com
+AMAT,Applied Materials,Information Technology,Semiconductor Materials & Equipment,"Santa Clara, California",1967,www.nasdaq.com
+APP,AppLovin,Communication Services,Advertising,"Palo Alto, California",2012,www.nasdaq.com
+APTV,Aptiv,Consumer Discretionary,Automotive Parts & Equipment,"Schaffhausen, Switzerland",1994,www.nyse.com
+ACGL,Arch Capital Group,Financials,Property & Casualty Insurance,"Hamilton, Bermuda",1995,www.nasdaq.com
+ADM,Archer Daniels Midland,Consumer Staples,Agricultural Products & Services,"Chicago, Illinois",1902,www.nyse.com
+ARES,Ares Management,Financials,Asset Management & Custody Banks,"Los Angeles, California",1977,www.nyse.com
+ANET,Arista Networks,Information Technology,Communications Equipment,"Santa Clara, California",2004,www.nyse.com
+AJG,Arthur J. Gallagher & Co.,Financials,Insurance Brokers,"Rolling Meadows, Illinois",1927,www.nyse.com
+AIZ,Assurant,Financials,Multi-line Insurance,"Atlanta, Georgia",1892,www.nyse.com
+T,AT&T,Communication Services,Integrated Telecommunication Services,"Dallas, Texas",1983 (1885),www.nyse.com
+ATO,Atmos Energy,Utilities,Gas Utilities,"Dallas, Texas",1906,www.nyse.com
+ADSK,Autodesk,Information Technology,Application Software,"San Francisco, California",1982,www.nasdaq.com
+ADP,Automatic Data Processing,Industrials,Human Resource & Employment Services,"Roseland, New Jersey",1949,www.nasdaq.com
+AZO,AutoZone,Consumer Discretionary,Automotive Retail,"Memphis, Tennessee",1979,www.nyse.com
+AVY,Avery Dennison,Materials,Paper & Plastic Packaging Products & Materials,"Mentor, Ohio",1935,www.nyse.com
+AXON,Axon Enterprise,Industrials,Aerospace & Defense,"Scottsdale, Arizona",1993,www.nasdaq.com
+BKR,Baker Hughes,Energy,Oil & Gas Equipment & Services,"Houston, Texas",2017,www.nasdaq.com
+BALL,Ball Corporation,Materials,"Metal, Glass & Plastic Containers","Broomfield, Colorado",1880,www.nyse.com
+BAC,Bank of America,Financials,Diversified Banks,"Charlotte, North Carolina",1998 (1923 / 1874),www.nyse.com
+BAX,Baxter International,Health Care,Health Care Equipment,"Deerfield, Illinois",1931,www.nyse.com
+BDX,Becton Dickinson,Health Care,Health Care Equipment,"Franklin Lakes, New Jersey",1897,www.nyse.com
+BRK.B,Berkshire Hathaway,Financials,Multi-Sector Holdings,"Omaha, Nebraska",1839,www.nyse.com
+BBY,Best Buy,Consumer Discretionary,Computer & Electronics Retail,"Richfield, Minnesota",1966,www.nyse.com
+BIIB,Biogen,Health Care,Biotechnology,"Cambridge, Massachusetts",1978,www.nasdaq.com
+BLK,BlackRock,Financials,Asset Management & Custody Banks,"New York City, New York",1988,www.nyse.com
+BX,Blackstone Inc.,Financials,Asset Management & Custody Banks,"New York City, New York",1985,www.nyse.com
+XYZ,"Block, Inc.",Financials,Transaction & Payment Processing Services,none,2009,www.nyse.com
+BE,Bloom Energy,Industrials,Electrical Components & Equipment,"San Jose, California",2001,www.nyse.com
+BNY,BNY Mellon,Financials,Asset Management & Custody Banks,"New York City, New York",2007 (1784),www.nyse.com
+BA,Boeing,Industrials,Aerospace & Defense,"Arlington, Virginia",1916,www.nyse.com
+BKNG,Booking Holdings,Consumer Discretionary,"Hotels, Resorts & Cruise Lines","Norwalk, Connecticut",1996,www.nasdaq.com
+BSX,Boston Scientific,Health Care,Health Care Equipment,"Marlborough, Massachusetts",1979,www.nyse.com
+BMY,Bristol Myers Squibb,Health Care,Pharmaceuticals,"New York City, New York",1989 (1887),www.nyse.com
+AVGO,Broadcom,Information Technology,Semiconductors,"Palo Alto, California",1961,www.nasdaq.com
+BR,Broadridge Financial Solutions,Industrials,Data Processing & Outsourced Services,"Lake Success, New York",1962,www.nyse.com
+BRO,Brown & Brown,Financials,Insurance Brokers,"Daytona Beach, Florida",1939,www.nyse.com
+BF.B,Brown–Forman,Consumer Staples,Distillers & Vintners,"Louisville, Kentucky",1870,www.nyse.com
+BG,Bunge Global,Consumer Staples,Agricultural Products & Services,"Chesterfield, Missouri",1818,www.nyse.com
+BXP,"BXP, Inc.",Real Estate,Office REITs,"Boston, Massachusetts",1970,www.nyse.com
+CHRW,C.H. Robinson,Industrials,Air Freight & Logistics,"Eden Prairie, Minnesota",1905,www.nasdaq.com
+CDNS,Cadence Design Systems,Information Technology,Application Software,"San Jose, California",1988,www.nasdaq.com
+CPT,Camden Property Trust,Real Estate,Multi-Family Residential REITs,"Houston, Texas",1981,www.nyse.com
+COF,Capital One,Financials,Consumer Finance,"Tysons Corner, Virginia",1994,www.nyse.com
+CAH,Cardinal Health,Health Care,Health Care Distributors,"Dublin, Ohio",1971,www.nyse.com
+CCL,Carnival Corporation,Consumer Discretionary,"Hotels, Resorts & Cruise Lines","Miami, Florida",1972,www.nyse.com
+CARR,Carrier Global,Industrials,Building Products,"Palm Beach Gardens, Florida","2020 (1915, United Technologies spinoff)",www.nyse.com
+CVNA,Carvana,Consumer Discretionary,Automotive Retail,"Tempe, Arizona",2012,www.nyse.com
+CASY,Casey's,Consumer Staples,Food Retail,"Ankeny, Iowa",1967,www.nasdaq.com
+CAT,Caterpillar Inc.,Industrials,Construction Machinery & Heavy Transportation Equipment,"Irving, Texas",1925,www.nyse.com
+CBOE,Cboe Global Markets,Financials,Financial Exchanges & Data,"Chicago, Illinois",1973,markets.cboe.com
+CBRE,CBRE Group,Real Estate,Real Estate Services,"Dallas, Texas",1906,www.nyse.com
+CDW,CDW Corporation,Information Technology,Technology Distributors,"Vernon Hills, Illinois",1984,www.nasdaq.com
+COR,Cencora,Health Care,Health Care Distributors,"Conshohocken, Pennsylvania",1985,www.nyse.com
+CNC,Centene Corporation,Health Care,Managed Health Care,"St. Louis, Missouri",1984,www.nyse.com
+CNP,CenterPoint Energy,Utilities,Multi-Utilities,"Houston, Texas",1882,www.nyse.com
+CF,CF Industries,Materials,Fertilizers & Agricultural Chemicals,"Deerfield, Illinois",1946,www.nyse.com
+CRL,Charles River Laboratories,Health Care,Life Sciences Tools & Services,"Wilmington, Massachusetts",1947,www.nyse.com
+SCHW,Charles Schwab Corporation,Financials,Investment Banking & Brokerage,"Westlake, Texas",1971,www.nyse.com
+CHTR,Charter Communications,Communication Services,Cable & Satellite,"Stamford, Connecticut",1993,www.nasdaq.com
+LNG,Cheniere Energy,Energy,Oil & Gas Storage & Transportation,"Houston, Texas",1996,www.nyse.com
+CVX,Chevron Corporation,Energy,Integrated Oil & Gas,"Houston, Texas",1879,www.nyse.com
+CMG,Chipotle Mexican Grill,Consumer Discretionary,Restaurants,"Newport Beach, California",1993,www.nyse.com
+CB,Chubb Limited,Financials,Property & Casualty Insurance,"Zurich, Switzerland",1985,www.nyse.com
+CHD,Church & Dwight,Consumer Staples,Household Products,"Ewing, New Jersey",1847,www.nyse.com
+CIEN,Ciena,Information Technology,Communications Equipment,"Hanover, Maryland",1992,www.nyse.com
+CI,Cigna,Health Care,Health Care Services,"Bloomfield, Connecticut",1982,www.nyse.com
+CINF,Cincinnati Financial,Financials,Property & Casualty Insurance,"Fairfield, Ohio",1950,www.nasdaq.com
+CTAS,Cintas,Industrials,Diversified Support Services,"Mason, Ohio",1929,www.nasdaq.com
+CSCO,Cisco,Information Technology,Communications Equipment,"San Jose, California",1984,www.nasdaq.com
+C,Citigroup,Financials,Diversified Banks,"New York City, New York",1998,www.nyse.com
+CFG,Citizens Financial Group,Financials,Regional Banks,"Providence, Rhode Island",1828,www.nyse.com
+CLX,Clorox,Consumer Staples,Household Products,"Oakland, California",1913,www.nyse.com
+CME,CME Group,Financials,Financial Exchanges & Data,"Chicago, Illinois",1848,www.nasdaq.com
+CMS,CMS Energy,Utilities,Multi-Utilities,"Jackson, Michigan",1886,www.nyse.com
+KO,Coca-Cola Company (The),Consumer Staples,Soft Drinks & Non-alcoholic Beverages,"Atlanta, Georgia",1886,www.nyse.com
+CTSH,Cognizant,Information Technology,IT Consulting & Other Services,"Teaneck, New Jersey",1994,www.nasdaq.com
+COHR,Coherent Corp.,Information Technology,Electronic Components,"Saxonburg, Pennsylvania",1971,www.nyse.com
+COIN,Coinbase,Financials,Financial Exchanges & Data,"New York City, New York",2012,www.nasdaq.com
+CL,Colgate-Palmolive,Consumer Staples,Household Products,"New York City, New York",1806,www.nyse.com
+CMCSA,Comcast,Communication Services,Cable & Satellite,"Philadelphia, Pennsylvania",1963,www.nasdaq.com
+FIX,Comfort Systems USA,Industrials,Construction & Engineering,"Houston, Texas",1997,www.nyse.com
+COP,ConocoPhillips,Energy,Oil & Gas Exploration & Production,"Houston, Texas",2002,www.nyse.com
+ED,Consolidated Edison,Utilities,Multi-Utilities,"New York City, New York",1823,www.nyse.com
+STZ,Constellation Brands,Consumer Staples,Distillers & Vintners,"Rochester, New York",1945,www.nyse.com
+CEG,Constellation Energy,Utilities,Electric Utilities,"Baltimore, Maryland",1999,www.nasdaq.com
+COO,Cooper Companies (The),Health Care,Health Care Supplies,"San Ramon, California",1958,www.nasdaq.com
+CPRT,Copart,Industrials,Diversified Support Services,"Dallas, Texas",1982,www.nasdaq.com
+GLW,Corning Inc.,Information Technology,Electronic Components,"Corning, New York",1851,www.nyse.com
+CPAY,Corpay,Financials,Transaction & Payment Processing Services,"Atlanta, Georgia",2000,www.nyse.com
+CSGP,CoStar Group,Real Estate,Real Estate Services,"Washington, D.C.",1987,www.nasdaq.com
+COST,Costco,Consumer Staples,Consumer Staples Merchandise Retail,"Issaquah, Washington",1976,www.nasdaq.com
+CRH,CRH plc,Materials,Construction Materials,"Dublin, Ireland",1970,www.nyse.com
+CRWD,CrowdStrike,Information Technology,Systems Software,"Austin, Texas",2011,www.nasdaq.com
+CCI,Crown Castle,Real Estate,Telecom Tower REITs,"Houston, Texas",1994,www.nyse.com
+CSX,CSX Corporation,Industrials,Rail Transportation,"Jacksonville, Florida",1980,www.nasdaq.com
+CMI,Cummins,Industrials,Construction Machinery & Heavy Transportation Equipment,"Columbus, Indiana",1919,www.nyse.com
+CVS,CVS Health,Health Care,Health Care Services,"Woonsocket, Rhode Island",1996,www.nyse.com
+DHR,Danaher Corporation,Health Care,Life Sciences Tools & Services,"Washington, D.C.",1969,www.nyse.com
+DRI,Darden Restaurants,Consumer Discretionary,Restaurants,"Orlando, Florida",1938,www.nyse.com
+DDOG,Datadog,Information Technology,Application Software,"New York City, New York",2010,www.nasdaq.com
+DVA,DaVita,Health Care,Health Care Services,"Denver, Colorado",1979,www.nyse.com
+DECK,Deckers Brands,Consumer Discretionary,Footwear,"Goleta, California",1973,www.nyse.com
+DE,Deere & Company,Industrials,Agricultural & Farm Machinery,"Moline, Illinois",1837,www.nyse.com
+DELL,Dell Technologies,Information Technology,"Technology Hardware, Storage & Peripherals","Round Rock, Texas",2016,www.nyse.com
+DAL,Delta Air Lines,Industrials,Passenger Airlines,"Atlanta, Georgia",1929,www.nyse.com
+DVN,Devon Energy,Energy,Oil & Gas Exploration & Production,"Oklahoma City, Oklahoma",1971,www.nyse.com
+DXCM,Dexcom,Health Care,Health Care Equipment,"San Diego, California",1999,www.nasdaq.com
+FANG,Diamondback Energy,Energy,Oil & Gas Exploration & Production,"Midland, Texas",2007,www.nasdaq.com
+DLR,Digital Realty,Real Estate,Data Center REITs,"Austin, Texas",2004,www.nyse.com
+DG,Dollar General,Consumer Staples,Consumer Staples Merchandise Retail,"Goodlettsville, Tennessee",1939,www.nyse.com
+DLTR,Dollar Tree,Consumer Staples,Consumer Staples Merchandise Retail,"Chesapeake, Virginia",1986,www.nasdaq.com
+D,Dominion Energy,Utilities,Multi-Utilities,"Richmond, Virginia",1983,www.nyse.com
+DPZ,Domino's,Consumer Discretionary,Restaurants,"Ann Arbor, Michigan",1960,www.nasdaq.com
+DASH,DoorDash,Consumer Discretionary,Specialized Consumer Services,"San Francisco, California",2012,www.nasdaq.com
+DOV,Dover Corporation,Industrials,Industrial Machinery & Supplies & Components,"Downers Grove, Illinois",1955,www.nyse.com
+DOW,Dow Inc.,Materials,Commodity Chemicals,"Midland, Michigan",2019 (1897),www.nyse.com
+DHI,D. R. Horton,Consumer Discretionary,Homebuilding,"Arlington, Texas",1978,www.nyse.com
+DTE,DTE Energy,Utilities,Multi-Utilities,"Detroit, Michigan",1995,www.nyse.com
+DUK,Duke Energy,Utilities,Electric Utilities,"Charlotte, North Carolina",1904,www.nyse.com
+DD,DuPont,Industrials,Industrial Conglomerates,"Wilmington, Delaware",2017 (1802),www.nyse.com
+ETN,Eaton Corporation,Industrials,Electrical Components & Equipment,"Dublin, Ireland",1911,www.nyse.com
+EBAY,eBay Inc.,Consumer Discretionary,Broadline Retail,"San Jose, California",1995,www.nasdaq.com
+ECHO,EchoStar,Communication Services,Wireless Telecommunication Services,"Englewood, Colorado",2008,www.nasdaq.com
+ECL,Ecolab,Materials,Specialty Chemicals,"Saint Paul, Minnesota",1923,www.nyse.com
+EIX,Edison International,Utilities,Electric Utilities,"Rosemead, California",1886,www.nyse.com
+EW,Edwards Lifesciences,Health Care,Health Care Equipment,"Irvine, California",1958,www.nyse.com
+ELV,Elevance Health,Health Care,Managed Health Care,"Indianapolis, Indiana",2014 (1946),www.nyse.com
+EME,Emcor,Industrials,Construction & Engineering,"Norwalk, Connecticut",1994,www.nyse.com
+EMR,Emerson Electric,Industrials,Electrical Components & Equipment,"Ferguson, Missouri",1890,www.nyse.com
+ETR,Entergy,Utilities,Electric Utilities,"New Orleans, Louisiana",1913,www.nyse.com
+EOG,EOG Resources,Energy,Oil & Gas Exploration & Production,"Houston, Texas",1999,www.nyse.com
+EQT,EQT Corporation,Energy,Oil & Gas Exploration & Production,"Pittsburgh, Pennsylvania",1888,www.nyse.com
+EFX,Equifax,Industrials,Research & Consulting Services,"Atlanta, Georgia",1899,www.nyse.com
+EQIX,Equinix,Real Estate,Data Center REITs,"Redwood City, California",1998,www.nasdaq.com
+ERIE,Erie Indemnity,Financials,Insurance Brokers,"Erie, Pennsylvania",1925,www.nasdaq.com
+ESS,Essex Property Trust,Real Estate,Multi-Family Residential REITs,"San Mateo, California",1971,www.nyse.com
+EL,Estée Lauder Companies (The),Consumer Staples,Personal Care Products,"New York City, New York",1946,www.nyse.com
+EG,Everest Group,Financials,Reinsurance,"Hamilton, Bermuda",1973,www.nyse.com
+EVRG,Evergy,Utilities,Electric Utilities,"Kansas City, Missouri",1909,www.nasdaq.com
+P,Everpure,Information Technology,"Technology Hardware, Storage & Peripherals","Santa Clara, California",2009,www.nyse.com
+ES,Eversource Energy,Utilities,Electric Utilities,"Hartford, Connecticut",1966,www.nyse.com
+EXC,Exelon,Utilities,Electric Utilities,"Chicago, Illinois",2000,www.nasdaq.com
+EXE,Expand Energy,Energy,Oil & Gas Exploration & Production,"Oklahoma City, Oklahoma",1989,www.nasdaq.com
+EXPE,Expedia Group,Consumer Discretionary,"Hotels, Resorts & Cruise Lines","Seattle, Washington",1996,www.nasdaq.com
+EXPD,Expeditors International,Industrials,Air Freight & Logistics,"Seattle, Washington",1979,www.nyse.com
+EXR,Extra Space Storage,Real Estate,Self-Storage REITs,"Salt Lake City, Utah",1977,www.nyse.com
+XOM,ExxonMobil,Energy,Integrated Oil & Gas,"Irving, Texas",1999,www.nyse.com
+FFIV,"F5, Inc.",Information Technology,Communications Equipment,"Seattle, Washington",1996,www.nasdaq.com
+FDS,FactSet,Financials,Financial Exchanges & Data,"Norwalk, Connecticut",1978,www.nyse.com
+FICO,Fair Isaac,Information Technology,Application Software,"Bozeman, Montana",1956,www.nyse.com
+FAST,Fastenal,Industrials,Trading Companies & Distributors,"Winona, Minnesota",1967,www.nasdaq.com
+FRT,Federal Realty Investment Trust,Real Estate,Retail REITs,"Rockville, Maryland",1962,www.nyse.com
+FDX,FedEx,Industrials,Air Freight & Logistics,"Memphis, Tennessee",1971,www.nyse.com
+FDXF,FedEx Freight,Industrials,Cargo Ground Transportation,"Memphis, Tennessee",1982,www.nyse.com
+FERG,Ferguson Enterprises,Industrials,Trading Companies & Distributors,"Newport News, Virginia",1953,www.nyse.com
+FIS,Fidelity National Information Services,Financials,Transaction & Payment Processing Services,"Jacksonville, Florida",1968,www.nyse.com
+FITB,Fifth Third Bancorp,Financials,Regional Banks,"Cincinnati, Ohio",1858,www.nyse.com
+FSLR,First Solar,Information Technology,Semiconductors,"Tempe, Arizona",1999,www.nasdaq.com
+FE,FirstEnergy,Utilities,Electric Utilities,"Akron, Ohio",1997,www.nyse.com
+FISV,Fiserv,Financials,Transaction & Payment Processing Services,"Brookfield, Wisconsin",1984,www.nasdaq.com
+FLEX,Flex Ltd.,Information Technology,Electronic Manufacturing Services,"Austin, Texas",1969,www.nasdaq.com
+F,Ford Motor Company,Consumer Discretionary,Automobile Manufacturers,"Dearborn, Michigan",1903,www.nyse.com
+FTNT,Fortinet,Information Technology,Systems Software,"Sunnyvale, California",2000,www.nasdaq.com
+FTV,Fortive,Industrials,Industrial Machinery & Supplies & Components,"Everett, Washington",2016,www.nyse.com
+FOXA,Fox Corporation (Class A),Communication Services,Broadcasting,"New York City, New York",2019,www.nasdaq.com
+FOX,Fox Corporation (Class B),Communication Services,Broadcasting,"New York City, New York",2019,www.nasdaq.com
+BEN,Franklin Resources,Financials,Asset Management & Custody Banks,"San Mateo, California",1947,www.nyse.com
+FCX,Freeport-McMoRan,Materials,Copper,"Phoenix, Arizona",1912,www.nyse.com
+GRMN,Garmin,Consumer Discretionary,Consumer Electronics,"Schaffhausen, Switzerland",1989,www.nyse.com
+IT,Gartner,Information Technology,IT Consulting & Other Services,"Stamford, Connecticut",1979,www.nyse.com
+GE,GE Aerospace,Industrials,Aerospace & Defense,"Evendale, Ohio",1892,www.nyse.com
+GEHC,GE HealthCare,Health Care,Health Care Equipment,"Chicago, Illinois",1994,www.nasdaq.com
+GEV,GE Vernova,Industrials,Heavy Electrical Equipment,"Cambridge, Massachusetts",2024,www.nyse.com
+GEN,Gen Digital,Information Technology,Systems Software,"Tempe, Arizona",1982,www.nasdaq.com
+GNRC,Generac,Industrials,Heavy Electrical Equipment,"Waukesha, Wisconsin",1959,www.nyse.com
+GD,General Dynamics,Industrials,Aerospace & Defense,"Reston, Virginia",1899,www.nyse.com
+GIS,General Mills,Consumer Staples,Packaged Foods & Meats,"Golden Valley, Minnesota",1856,www.nyse.com
+GM,General Motors,Consumer Discretionary,Automobile Manufacturers,"Detroit, Michigan",1908,www.nasdaq.com
+GPC,Genuine Parts Company,Consumer Discretionary,Distributors,"Atlanta, Georgia",1925,www.nyse.com
+GILD,Gilead Sciences,Health Care,Biotechnology,"Foster City, California",1987,www.nasdaq.com
+GPN,Global Payments,Financials,Transaction & Payment Processing Services,"Atlanta, Georgia",2000,www.nyse.com
+GL,Globe Life,Financials,Life & Health Insurance,"McKinney, Texas",1900,www.nyse.com
+GDDY,GoDaddy,Information Technology,Internet Services & Infrastructure,"Tempe, Arizona",1997,www.nyse.com
+GS,Goldman Sachs,Financials,Investment Banking & Brokerage,"New York City, New York",1869,www.nyse.com
+HAL,Halliburton,Energy,Oil & Gas Equipment & Services,"Houston, Texas",1919,www.nyse.com
+HIG,Hartford (The),Financials,Property & Casualty Insurance,"Hartford, Connecticut",1810,www.nyse.com
+HAS,Hasbro,Consumer Discretionary,Leisure Products,"Pawtucket, Rhode Island",1923,www.nasdaq.com
+HCA,HCA Healthcare,Health Care,Health Care Facilities,"Nashville, Tennessee",1968,www.nyse.com
+DOC,Healthpeak Properties,Real Estate,Health Care REITs,"Denver, Colorado",1985,www.nyse.com
+HSIC,Henry Schein,Health Care,Health Care Distributors,"Melville, New York",1932,www.nasdaq.com
+HSY,Hershey Company (The),Consumer Staples,Packaged Foods & Meats,"Hershey, Pennsylvania",1894,www.nyse.com
+HPE,Hewlett Packard Enterprise,Information Technology,"Technology Hardware, Storage & Peripherals","Houston, Texas",2015,www.nyse.com
+HLT,Hilton Worldwide,Consumer Discretionary,"Hotels, Resorts & Cruise Lines","Tysons Corner, Virginia",1919,www.nasdaq.com
+HD,Home Depot (The),Consumer Discretionary,Home Improvement Retail,"Atlanta, Georgia",1978,www.nyse.com
+HONA,Honeywell Aerospace,Industrials,Aerospace & Defense,"Phoenix, Arizona",1914,www.nasdaq.com
+HON,Honeywell Technologies,Industrials,Industrial Conglomerates,"Charlotte, North Carolina",1906,www.nasdaq.com
+HRL,Hormel Foods,Consumer Staples,Packaged Foods & Meats,"Austin, Minnesota",1891,www.nyse.com
+HST,Host Hotels & Resorts,Real Estate,Hotel & Resort REITs,"Bethesda, Maryland",1993,www.nasdaq.com
+HWM,Howmet Aerospace,Industrials,Aerospace & Defense,"Pittsburgh, Pennsylvania",1888,www.nyse.com
+HPQ,HP Inc.,Information Technology,"Technology Hardware, Storage & Peripherals","Palo Alto, California",1939 (2015),www.nyse.com
+HUBB,Hubbell Incorporated,Industrials,Industrial Machinery & Supplies & Components,"Shelton, Connecticut",1888,www.nyse.com
+HUM,Humana,Health Care,Managed Health Care,"Louisville, Kentucky",1961,www.nyse.com
+HBAN,Huntington Bancshares,Financials,Regional Banks,"Columbus, Ohio ; Detroit, Michigan",1866,www.nasdaq.com
+HII,Huntington Ingalls Industries,Industrials,Aerospace & Defense,"Newport News, Virginia",2011,www.nyse.com
+IBM,IBM,Information Technology,IT Consulting & Other Services,"Armonk, New York",1911,www.nyse.com
+IEX,IDEX Corporation,Industrials,Industrial Machinery & Supplies & Components,"Northbrook, Illinois",1988,www.nyse.com
+IDXX,Idexx Laboratories,Health Care,Health Care Equipment,"Westbrook, Maine",1983,www.nasdaq.com
+ITW,Illinois Tool Works,Industrials,Industrial Machinery & Supplies & Components,"Glenview, Illinois",1912,www.nyse.com
+ILMN,"Illumina, Inc.",Health Care,Life Sciences Tools & Services,"San Diego, California",1998,www.nasdaq.com
+INCY,Incyte,Health Care,Biotechnology,"Wilmington, Delaware",1991,www.nasdaq.com
+IR,Ingersoll Rand,Industrials,Industrial Machinery & Supplies & Components,"Davidson, North Carolina",1859,www.nyse.com
+PODD,Insulet Corporation,Health Care,Health Care Equipment,"Acton, Massachusetts",2000,www.nasdaq.com
+INTC,Intel,Information Technology,Semiconductors,"Santa Clara, California",1968,www.nasdaq.com
+IBKR,Interactive Brokers,Financials,Investment Banking & Brokerage,"Greenwich, Connecticut",1977,www.nasdaq.com
+ICE,Intercontinental Exchange,Financials,Financial Exchanges & Data,"Atlanta, Georgia",2000,www.nyse.com
+IFF,International Flavors & Fragrances,Materials,Specialty Chemicals,"New York City, New York",1958 (1889),www.nyse.com
+IP,International Paper,Materials,Paper & Plastic Packaging Products & Materials,"Memphis, Tennessee",1898,www.nyse.com
+INTU,Intuit,Information Technology,Application Software,"Mountain View, California",1983,www.nasdaq.com
+ISRG,Intuitive Surgical,Health Care,Health Care Equipment,"Sunnyvale, California",1995,www.nasdaq.com
+IVZ,Invesco,Financials,Asset Management & Custody Banks,"Atlanta, Georgia",1935,www.nyse.com
+INVH,Invitation Homes,Real Estate,Single-Family Residential REITs,"Dallas, Texas",2012,www.nyse.com
+IQV,IQVIA,Health Care,Life Sciences Tools & Services,"Durham, North Carolina",1982,www.nyse.com
+IRM,Iron Mountain,Real Estate,Other Specialized REITs,"Portsmouth, New Hampshire",1951,www.nyse.com
+JBHT,J.B. Hunt,Industrials,Cargo Ground Transportation,"Lowell, Arkansas",1961,www.nasdaq.com
+JBL,Jabil,Information Technology,Electronic Manufacturing Services,"St. Petersburg, Florida",1966,www.nyse.com
+JKHY,Jack Henry & Associates,Financials,Transaction & Payment Processing Services,"Monett, Missouri",1976,www.nasdaq.com
+J,Jacobs Solutions,Industrials,Construction & Engineering,"Dallas, Texas",1947,www.nyse.com
+JNJ,Johnson & Johnson,Health Care,Pharmaceuticals,"New Brunswick, New Jersey",1886,www.nyse.com
+JCI,Johnson Controls,Industrials,Building Products,"Cork, Ireland",1885,www.nyse.com
+JPM,JPMorgan Chase,Financials,Diversified Banks,"New York City, New York",2000 (1799 / 1871),www.nyse.com
+KDP,Keurig Dr Pepper,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,"Burlington, Massachusetts",1981,www.nasdaq.com
+KEY,KeyCorp,Financials,Regional Banks,"Cleveland, Ohio",1825,www.nyse.com
+KEYS,Keysight Technologies,Information Technology,Electronic Equipment & Instruments,"Santa Rosa, California",2014 (1939),www.nyse.com
+KMB,Kimberly-Clark,Consumer Staples,Household Products,"Irving, Texas",1872,www.nasdaq.com
+KIM,Kimco Realty,Real Estate,Retail REITs,"Jericho, New York",1958,www.nyse.com
+KMI,Kinder Morgan,Energy,Oil & Gas Storage & Transportation,"Houston, Texas",1997,www.nyse.com
+KKR,KKR & Co.,Financials,Asset Management & Custody Banks,"New York City, New York",1976,www.nyse.com
+KLAC,KLA Corporation,Information Technology,Semiconductor Materials & Equipment,"Milpitas, California",1975/1977 (1997),www.nasdaq.com
+KHC,Kraft Heinz,Consumer Staples,Packaged Foods & Meats,"Chicago, Illinois; Pittsburgh, Pennsylvania",2015 (1869),www.nyse.com
+KR,Kroger,Consumer Staples,Food Retail,"Cincinnati, Ohio",1883,www.nyse.com
+LHX,L3Harris,Industrials,Aerospace & Defense,"Melbourne, Florida","2019 ( L3 1997, Harris 1895)",www.nyse.com
+LH,Labcorp,Health Care,Health Care Services,"Burlington, North Carolina",1978,www.nyse.com
+LRCX,Lam Research,Information Technology,Semiconductor Materials & Equipment,"Fremont, California",1980,www.nasdaq.com
+LVS,Las Vegas Sands,Consumer Discretionary,Casinos & Gaming,"Las Vegas, Nevada",1988,www.nyse.com
+LDOS,Leidos,Industrials,Diversified Support Services,"Reston, Virginia",1969,www.nyse.com
+LEN,Lennar,Consumer Discretionary,Homebuilding,"Miami, Florida",1954,www.nyse.com
+LII,Lennox International,Industrials,Building Products,"Richardson, Texas",1895,www.nyse.com
+LLY,Lilly (Eli),Health Care,Pharmaceuticals,"Indianapolis, Indiana",1876,www.nyse.com
+LIN,Linde plc,Materials,Industrial Gases,"Guildford, United Kingdom",1879,www.nasdaq.com
+LYV,Live Nation Entertainment,Communication Services,Movies & Entertainment,"Beverly Hills, California",2010,www.nyse.com
+LMT,Lockheed Martin,Industrials,Aerospace & Defense,"Bethesda, Maryland",1995,www.nyse.com
+L,Loews Corporation,Financials,Multi-line Insurance,"New York City, New York",1959,www.nyse.com
+LOW,Lowe's,Consumer Discretionary,Home Improvement Retail,"Mooresville, North Carolina",1904/1946/1959,www.nyse.com
+LULU,Lululemon Athletica,Consumer Discretionary,"Apparel, Accessories & Luxury Goods","Vancouver, Canada",1998,www.nasdaq.com
+LITE,Lumentum,Information Technology,Communications Equipment,"San Jose, California",2015,www.nasdaq.com
+LYB,LyondellBasell,Materials,Specialty Chemicals,"Rotterdam, Netherlands",2007,www.nyse.com
+MTB,M&T Bank,Financials,Regional Banks,"Buffalo, New York",1856,www.nyse.com
+MPC,Marathon Petroleum,Energy,Oil & Gas Refining & Marketing,"Findlay, Ohio",2009 (1887),www.nyse.com
+MAR,Marriott International,Consumer Discretionary,"Hotels, Resorts & Cruise Lines","Bethesda, Maryland",1927,www.nasdaq.com
+MRSH,Marsh McLennan,Financials,Insurance Brokers,"New York City, New York",1905,www.nyse.com
+MLM,Martin Marietta Materials,Materials,Construction Materials,"Raleigh, North Carolina",1993,www.nyse.com
+MRVL,Marvell Technology,Information Technology,Semiconductors,"Santa Clara, California",1995,www.nasdaq.com
+MAS,Masco,Industrials,Building Products,"Livonia, Michigan",1929,www.nyse.com
+MA,Mastercard,Financials,Transaction & Payment Processing Services,"Harrison, New York",1966,www.nyse.com
+MKC,McCormick & Company,Consumer Staples,Packaged Foods & Meats,"Hunt Valley, Maryland",1889,www.nyse.com
+MCD,McDonald's,Consumer Discretionary,Restaurants,"Chicago, Illinois",1940,www.nyse.com
+MCK,McKesson,Health Care,Health Care Distributors,"Irving, Texas",1833,www.nyse.com
+MDT,Medtronic,Health Care,Health Care Equipment,"Galway, Ireland",1949,www.nyse.com
+MRK,Merck & Co.,Health Care,Pharmaceuticals,"Kenilworth, New Jersey",1891,www.nyse.com
+META,Meta Platforms,Communication Services,Interactive Media & Services,"Menlo Park, California",2004,www.nasdaq.com
+MET,MetLife,Financials,Life & Health Insurance,"New York City, New York",1868,www.nyse.com
+MTD,Mettler Toledo,Health Care,Life Sciences Tools & Services,"Columbus, Ohio",1945,www.nyse.com
+MGM,MGM Resorts,Consumer Discretionary,Casinos & Gaming,"Paradise, Nevada",1986,www.nyse.com
+MCHP,Microchip Technology,Information Technology,Semiconductors,"Chandler, Arizona",1989,www.nasdaq.com
+MU,Micron Technology,Information Technology,Semiconductors,"Boise, Idaho",1978,www.nasdaq.com
+MSFT,Microsoft,Information Technology,Systems Software,"Redmond, Washington",1975,www.nasdaq.com
+MAA,Mid-America Apartment Communities,Real Estate,Multi-Family Residential REITs,"Memphis, Tennessee",1977,www.nyse.com
+MRNA,Moderna,Health Care,Biotechnology,"Cambridge, Massachusetts",2010,www.nasdaq.com
+MDLZ,Mondelez International,Consumer Staples,Packaged Foods & Meats,"Chicago, Illinois",2012,www.nasdaq.com
+MPWR,Monolithic Power Systems,Information Technology,Semiconductors,"Kirkland, Washington",1997,www.nasdaq.com
+MNST,Monster Beverage,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,"Corona, California",2012 (1935),www.nasdaq.com
+MCO,Moody's Corporation,Financials,Financial Exchanges & Data,"New York City, New York",1909,www.nyse.com
+MS,Morgan Stanley,Financials,Investment Banking & Brokerage,"New York City, New York",1935,www.nyse.com
+MSI,Motorola Solutions,Information Technology,Communications Equipment,"Chicago, Illinois",1928 (2011),www.nyse.com
+MSCI,MSCI,Financials,Financial Exchanges & Data,"New York City, New York",1969,www.nyse.com
+NDAQ,"Nasdaq, Inc.",Financials,Financial Exchanges & Data,"New York City, New York",1971,www.nasdaq.com
+NTAP,NetApp,Information Technology,"Technology Hardware, Storage & Peripherals","San Jose, California",1992,www.nasdaq.com
+NFLX,Netflix,Communication Services,Movies & Entertainment,"Los Gatos, California",1997,www.nasdaq.com
+NEM,Newmont,Materials,Gold,"Denver, Colorado",1921,www.nyse.com
+NWSA,News Corp (Class A),Communication Services,Publishing,"New York City, New York",2013 ( News Corporation 1980),www.nasdaq.com
+NWS,News Corp (Class B),Communication Services,Publishing,"New York City, New York",2013 ( News Corporation 1980),www.nasdaq.com
+NEE,NextEra Energy,Utilities,Multi-Utilities,"Juno Beach, Florida",1984 (1925),www.nyse.com
+NKE,"Nike, Inc.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods","Washington County, Oregon",1964,www.nyse.com
+NI,NiSource,Utilities,Multi-Utilities,"Merrillville, Indiana",1912,www.nyse.com
+NDSN,Nordson Corporation,Industrials,Industrial Machinery & Supplies & Components,"Westlake, Ohio",1935,www.nasdaq.com
+NSC,Norfolk Southern,Industrials,Rail Transportation,"Atlanta, Georgia",1881/1894 (1980),www.nyse.com
+NTRS,Northern Trust,Financials,Asset Management & Custody Banks,"Chicago, Illinois",1889,www.nasdaq.com
+NOC,Northrop Grumman,Industrials,Aerospace & Defense,"West Falls Church, Virginia [ 2 ]","1994 (Northrop 1939, Grumman 1930)",www.nyse.com
+NCLH,Norwegian Cruise Line Holdings,Consumer Discretionary,"Hotels, Resorts & Cruise Lines","Miami-Dade County, Florida [ 3 ]",2011 (1966),www.nyse.com
+NRG,NRG Energy,Utilities,Independent Power Producers & Energy Traders,"Houston, Texas",1992,www.nyse.com
+NUE,Nucor,Materials,Steel,"Charlotte, North Carolina",1940,www.nyse.com
+NVDA,Nvidia,Information Technology,Semiconductors,"Santa Clara, California",1993,www.nasdaq.com
+NVR,"NVR, Inc.",Consumer Discretionary,Homebuilding,"Reston, Virginia",1980,www.nyse.com
+NXPI,NXP Semiconductors,Information Technology,Semiconductors,"Eindhoven, Netherlands",1953,www.nasdaq.com
+ORLY,O'Reilly Automotive,Consumer Discretionary,Automotive Retail,"Springfield, Missouri",1957,www.nasdaq.com
+OXY,Occidental Petroleum,Energy,Oil & Gas Exploration & Production,"Houston, Texas",1920,www.nyse.com
+OKTA,"Okta, Inc.",Information Technology,Application Software,"San Francisco, California",2009,www.nasdaq.com
+ODFL,Old Dominion,Industrials,Cargo Ground Transportation,"Thomasville, North Carolina",1934,www.nasdaq.com
+OMC,Omnicom Group,Communication Services,Advertising,"New York City, New York",1986,www.nyse.com
+ON,ON Semiconductor,Information Technology,Semiconductors,"Phoenix, Arizona",1999,www.nasdaq.com
+OKE,Oneok,Energy,Oil & Gas Storage & Transportation,"Tulsa, Oklahoma",1906,www.nyse.com
+ORCL,Oracle Corporation,Information Technology,Application Software,"Austin, Texas",1977,www.nyse.com
+OTIS,Otis Worldwide,Industrials,Industrial Machinery & Supplies & Components,"Farmington, Connecticut","2020 (1853, United Technologies spinoff)",www.nyse.com
+PCAR,Paccar,Industrials,Construction Machinery & Heavy Transportation Equipment,"Bellevue, Washington",1905,www.nasdaq.com
+PKG,Packaging Corporation of America,Materials,Paper & Plastic Packaging Products & Materials,"Lake Forest, Illinois",1959,www.nyse.com
+PLTR,Palantir Technologies,Information Technology,Application Software,"Aventura, Florida",2003,www.nasdaq.com
+PANW,Palo Alto Networks,Information Technology,Systems Software,"Santa Clara, California",2005,www.nasdaq.com
+PH,Parker Hannifin,Industrials,Industrial Machinery & Supplies & Components,"Cleveland, Ohio",1917,www.nyse.com
+PAYX,Paychex,Industrials,Human Resource & Employment Services,"Penfield, New York",1971,www.nasdaq.com
+PYPL,PayPal,Financials,Transaction & Payment Processing Services,"San Jose, California",1998,www.nasdaq.com
+PNR,Pentair,Industrials,Industrial Machinery & Supplies & Components,"Worsley, United Kingdom",1966,www.nyse.com
+PEP,PepsiCo,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,"Purchase, New York",1898,www.nasdaq.com
+PFE,Pfizer,Health Care,Pharmaceuticals,"New York City, New York",1849,www.nyse.com
+PCG,PG&E Corporation,Utilities,Multi-Utilities,"Oakland, California",1905,www.nyse.com
+PM,Philip Morris International,Consumer Staples,Tobacco,"New York City, New York",2008 (1847),www.nyse.com
+PSX,Phillips 66,Energy,Oil & Gas Refining & Marketing,"Houston, Texas",2012 (1917),www.nyse.com
+PNW,Pinnacle West Capital,Utilities,Multi-Utilities,"Phoenix, Arizona",1985,www.nyse.com
+PNC,PNC Financial Services,Financials,Diversified Banks,"Pittsburgh, Pennsylvania",1845,www.nyse.com
+PPG,PPG Industries,Materials,Specialty Chemicals,"Pittsburgh, Pennsylvania",1883,www.nyse.com
+PPL,PPL Corporation,Utilities,Electric Utilities,"Allentown, Pennsylvania",1920,www.nyse.com
+PFG,Principal Financial Group,Financials,Life & Health Insurance,"Des Moines, Iowa",1879,www.nasdaq.com
+PG,Procter & Gamble,Consumer Staples,Personal Care Products,"Cincinnati, Ohio",1837,www.nyse.com
+PGR,Progressive Corporation,Financials,Property & Casualty Insurance,"Mayfield Village, Ohio",1937,www.nyse.com
+PLD,Prologis,Real Estate,Industrial REITs,"San Francisco, California",1983,www.nyse.com
+PRU,Prudential Financial,Financials,Life & Health Insurance,"Newark, New Jersey",1875,www.nyse.com
+PTC,PTC Inc.,Information Technology,Application Software,"Boston, Massachusetts",1985,www.nasdaq.com
+PEG,Public Service Enterprise Group,Utilities,Electric Utilities,"Newark, New Jersey",1903,www.nyse.com
+PSA,Public Storage,Real Estate,Self-Storage REITs,"Glendale, California",1972,www.nyse.com
+PHM,PulteGroup,Consumer Discretionary,Homebuilding,"Atlanta, Georgia",1956,www.nyse.com
+Q,Qnity Electronics,Information Technology,Semiconductor Materials & Equipment,"Wilmington, Delaware",2025,www.nyse.com
+QCOM,Qualcomm,Information Technology,Semiconductors,"San Diego, California",1985,www.nasdaq.com
+PWR,Quanta Services,Industrials,Construction & Engineering,"Houston, Texas",1997,www.nyse.com
+DGX,Quest Diagnostics,Health Care,Health Care Services,"Secaucus, New Jersey",1967,www.nyse.com
+RL,Ralph Lauren Corporation,Consumer Discretionary,"Apparel, Accessories & Luxury Goods","New York City, New York",1967,www.nyse.com
+RJF,Raymond James Financial,Financials,Investment Banking & Brokerage,"St. Petersburg, Florida",1962,www.nyse.com
+RDDT,Reddit,Communication Services,Interactive Media & Services,"San Francisco, California",2005,www.nyse.com
+O,Realty Income,Real Estate,Retail REITs,"San Diego, California",1969,www.nyse.com
+REG,Regency Centers,Real Estate,Retail REITs,"Jacksonville, Florida",1963,www.nasdaq.com
+REGN,Regeneron Pharmaceuticals,Health Care,Biotechnology,"Tarrytown, New York",1988,www.nasdaq.com
+RF,Regions Financial Corporation,Financials,Regional Banks,"Birmingham, Alabama",1971,www.nyse.com
+RSG,Republic Services,Industrials,Environmental & Facilities Services,"Phoenix, Arizona",1998 (1981),www.nyse.com
+RMD,ResMed,Health Care,Health Care Equipment,"San Diego, California",1989,www.nyse.com
+RVTY,Revvity,Health Care,Health Care Equipment,"Waltham, Massachusetts",1937,www.nyse.com
+HOOD,Robinhood Markets,Financials,Investment Banking & Brokerage,"Menlo Park, California",2013,www.nasdaq.com
+RKT,Rocket Companies,Financials,Commercial & Residential Mortgage Finance,"Detroit, Michigan",1985,www.nyse.com
+ROK,Rockwell Automation,Industrials,Electrical Components & Equipment,"Milwaukee, Wisconsin",1903,www.nyse.com
+ROIV,Roivant Sciences,Health Care,Biotechnology,"New York City, New York",2014,www.nasdaq.com
+ROL,"Rollins, Inc.",Industrials,Environmental & Facilities Services,"Atlanta, Georgia",1948,www.nyse.com
+ROP,Roper Technologies,Information Technology,Electronic Equipment & Instruments,"Sarasota, Florida",1981,www.nasdaq.com
+ROST,Ross Stores,Consumer Discretionary,Apparel Retail,"Dublin, California",1982,www.nasdaq.com
+RCL,Royal Caribbean Group,Consumer Discretionary,"Hotels, Resorts & Cruise Lines","Miami, Florida",1997,www.nyse.com
+RTX,RTX Corporation,Industrials,Aerospace & Defense,"Waltham, Massachusetts",1922,www.nyse.com
+SPGI,S&P Global,Financials,Financial Exchanges & Data,"New York City, New York",1917,www.nyse.com
+CRM,Salesforce,Information Technology,Application Software,"San Francisco, California",1999,www.nyse.com
+SNDK,Sandisk,Information Technology,"Technology Hardware, Storage & Peripherals","Milpitas, California",1988,www.nasdaq.com
+SBAC,SBA Communications,Real Estate,Telecom Tower REITs,"Boca Raton, Florida",1989,www.nasdaq.com
+SLB,Schlumberger,Energy,Oil & Gas Equipment & Services,"Houston, Texas",1926,www.nyse.com
+STX,Seagate Technology,Information Technology,"Technology Hardware, Storage & Peripherals","Dublin, Ireland",1979,www.nasdaq.com
+SRE,Sempra,Utilities,Multi-Utilities,"San Diego, California",1998,www.nyse.com
+NOW,ServiceNow,Information Technology,Systems Software,"Santa Clara, California",2003,www.nyse.com
+SN,SharkNinja,Consumer Discretionary,Household Appliances,"Needham, Massachusetts",1994,www.nyse.com
+SHW,Sherwin-Williams,Materials,Specialty Chemicals,"Cleveland, Ohio",1866,www.nyse.com
+SPG,Simon Property Group,Real Estate,Retail REITs,"Indianapolis, Indiana",2003,www.nyse.com
+SKYD,Skydance,Communication Services,Movies & Entertainment,"New York City, New York",2025 ( Paramount Pictures 1912),www.nyse.com
+SWKS,Skyworks Solutions,Information Technology,Semiconductors,"Irvine, California",2002,www.nasdaq.com
+SJM,J.M. Smucker Company (The),Consumer Staples,Packaged Foods & Meats,"Orrville, Ohio",1897,www.nyse.com
+SW,Smurfit Westrock,Materials,Paper & Plastic Packaging Products & Materials,"Dublin, Ireland",1934,www.nyse.com
+SNA,Snap-on,Industrials,Industrial Machinery & Supplies & Components,"Kenosha, Wisconsin",1920,www.nyse.com
+SOLV,Solventum,Health Care,Health Care Technology,"Saint Paul, Minnesota",2023,www.nyse.com
+SO,Southern Company,Utilities,Electric Utilities,"Atlanta, Georgia",1945,www.nyse.com
+LUV,Southwest Airlines,Industrials,Passenger Airlines,"Dallas, Texas",1967,www.nyse.com
+SWK,Stanley Black & Decker,Industrials,Industrial Machinery & Supplies & Components,"New Britain, Connecticut",1843,www.nyse.com
+SBUX,Starbucks,Consumer Discretionary,Restaurants,"Seattle, Washington",1971,www.nasdaq.com
+STT,State Street Corporation,Financials,Asset Management & Custody Banks,"Boston, Massachusetts",1792,www.nyse.com
+STLD,Steel Dynamics,Materials,Steel,"Fort Wayne, Indiana",1993,www.nasdaq.com
+STE,Steris,Health Care,Health Care Equipment,"Dublin, Ireland",1985,www.nyse.com
+SYK,Stryker Corporation,Health Care,Health Care Equipment,"Kalamazoo, Michigan",1941,www.nyse.com
+SMCI,Supermicro,Information Technology,"Technology Hardware, Storage & Peripherals","San Jose, California",1993,www.nasdaq.com
+SYF,Synchrony Financial,Financials,Consumer Finance,"Stamford, Connecticut",2003,www.nyse.com
+SNPS,Synopsys,Information Technology,Application Software,"Sunnyvale, California",1986,www.nasdaq.com
+SYY,Sysco,Consumer Staples,Food Distributors,"Houston, Texas",1969,www.nyse.com
+TMUS,T-Mobile US,Communication Services,Wireless Telecommunication Services,"Bellevue, Washington",1994,www.nasdaq.com
+TROW,T. Rowe Price,Financials,Asset Management & Custody Banks,"Baltimore, Maryland",1937,www.nasdaq.com
+TTWO,Take-Two Interactive,Communication Services,Interactive Home Entertainment,"New York City, New York",1993,www.nasdaq.com
+TPR,"Tapestry, Inc.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods","New York City, New York",2017,www.nyse.com
+TRGP,Targa Resources,Energy,Oil & Gas Storage & Transportation,"Houston, Texas",2005,www.nyse.com
+TGT,Target Corporation,Consumer Staples,Consumer Staples Merchandise Retail,"Minneapolis, Minnesota",1902,www.nyse.com
+TEL,TE Connectivity,Information Technology,Electronic Manufacturing Services,"Galway, Ireland",2007,www.nyse.com
+TDY,Teledyne Technologies,Information Technology,Electronic Equipment & Instruments,"Thousand Oaks, California",1960,www.nyse.com
+TER,Teradyne,Information Technology,Semiconductor Materials & Equipment,"North Reading, Massachusetts",1960,www.nasdaq.com
+TSLA,"Tesla, Inc.",Consumer Discretionary,Automobile Manufacturers,"Austin, Texas",2003,www.nasdaq.com
+TXN,Texas Instruments,Information Technology,Semiconductors,"Dallas, Texas",1930,www.nasdaq.com
+TPL,Texas Pacific Land Corporation,Energy,Oil & Gas Exploration & Production,"Dallas, Texas",1888,www.nyse.com
+TXT,Textron,Industrials,Aerospace & Defense,"Providence, Rhode Island",1923,www.nyse.com
+TMO,Thermo Fisher Scientific,Health Care,Life Sciences Tools & Services,"Waltham, Massachusetts",2006 (1902),www.nyse.com
+TJX,TJX Companies,Consumer Discretionary,Apparel Retail,"Framingham, Massachusetts",1987,www.nyse.com
+TKO,TKO Group Holdings,Communication Services,Movies & Entertainment,"New York City, New York",2023,www.nyse.com
+TSCO,Tractor Supply,Consumer Discretionary,Other Specialty Retail,"Brentwood, Tennessee",1938,www.nasdaq.com
+TT,Trane Technologies,Industrials,Building Products,"Dublin, Ireland",1871,www.nyse.com
+TDG,TransDigm Group,Industrials,Aerospace & Defense,"Cleveland, Ohio",1993,www.nyse.com
+TRV,Travelers Companies (The),Financials,Property & Casualty Insurance,"New York City, New York",1853,www.nyse.com
+TRMB,Trimble Inc.,Information Technology,Application Software,"Westminster, Colorado",1978,www.nasdaq.com
+TFC,Truist Financial,Financials,Diversified Banks,"Charlotte, North Carolina",1872,www.nyse.com
+TWLO,Twilio,Information Technology,Systems Software,"San Francisco, California",2008,www.nyse.com
+TYL,Tyler Technologies,Information Technology,Application Software,"Plano, Texas",1966,www.nyse.com
+TSN,Tyson Foods,Consumer Staples,Packaged Foods & Meats,"Springdale, Arkansas",1935,www.nyse.com
+USB,U.S. Bancorp,Financials,Diversified Banks,"Minneapolis, Minnesota",1968,www.nyse.com
+UBER,Uber,Industrials,Passenger Ground Transportation,"San Francisco, California",2009,www.nyse.com
+UDR,"UDR, Inc.",Real Estate,Multi-Family Residential REITs,"Highlands Ranch, Colorado",1972,www.nyse.com
+ULTA,Ulta Beauty,Consumer Discretionary,Other Specialty Retail,"Bolingbrook, Illinois",1990,www.nasdaq.com
+UNP,Union Pacific Corporation,Industrials,Rail Transportation,"Omaha, Nebraska",1862,www.nyse.com
+UAL,United Airlines Holdings,Industrials,Passenger Airlines,"Chicago, Illinois",1967,www.nasdaq.com
+UPS,United Parcel Service,Industrials,Air Freight & Logistics,"Sandy Springs, Georgia",1907,www.nyse.com
+URI,United Rentals,Industrials,Trading Companies & Distributors,"Stamford, Connecticut",1997,www.nyse.com
+UNH,UnitedHealth Group,Health Care,Managed Health Care,"Eden Prairie, Minnesota",1977,www.nyse.com
+UHS,Universal Health Services,Health Care,Health Care Facilities,"King of Prussia, Pennsylvania",1979,www.nyse.com
+VLO,Valero Energy,Energy,Oil & Gas Refining & Marketing,"San Antonio, Texas",1980,www.nyse.com
+VEEV,Veeva Systems,Health Care,Health Care Technology,"Pleasanton, California",2007,www.nyse.com
+VTR,Ventas,Real Estate,Health Care REITs,"Chicago, Illinois",1998,www.nyse.com
+VLTO,Veralto,Industrials,Environmental & Facilities Services,"Waltham, Massachusetts",2023,www.nyse.com
+VRSN,Verisign,Information Technology,Internet Services & Infrastructure,"Reston, Virginia",1995,www.nasdaq.com
+VRSK,Verisk Analytics,Industrials,Research & Consulting Services,"Jersey City, New Jersey",1971,www.nasdaq.com
+VZ,Verizon,Communication Services,Integrated Telecommunication Services,"New York City, New York",1983 (1877),www.nyse.com
+VRTX,Vertex Pharmaceuticals,Health Care,Biotechnology,"Boston, Massachusetts",1989,www.nasdaq.com
+VRT,Vertiv,Industrials,Electrical Components & Equipment,"Westerville, Ohio",2016,www.nyse.com
+VTRS,Viatris,Health Care,Pharmaceuticals,"Pittsburgh, Pennsylvania",1961,www.nasdaq.com
+VICI,Vici Properties,Real Estate,Hotel & Resort REITs,"New York City, New York",2017,www.nyse.com
+V,Visa Inc.,Financials,Transaction & Payment Processing Services,"San Francisco, California",1958,www.nyse.com
+VST,Vistra Corp .,Utilities,Electric Utilities,"Irving, Texas",2016,www.nyse.com
+VMRK,Vivmark Residential,Real Estate,Multi-Family Residential REITs,"Chicago, Illinois",1969,www.nyse.com
+VMC,Vulcan Materials Company,Materials,Construction Materials,"Birmingham, Alabama",1909,www.nyse.com
+VYLR,Vylor,Consumer Staples,Agricultural Products & Services,"Johnston, Iowa",2026,www.nyse.com
+WRB,W. R. Berkley Corporation,Financials,Property & Casualty Insurance,"Greenwich, Connecticut",1967,www.nyse.com
+GWW,W. W. Grainger,Industrials,Industrial Machinery & Supplies & Components,"Lake Forest, Illinois",1927,www.nyse.com
+WAB,Wabtec,Industrials,Construction Machinery & Heavy Transportation Equipment,"Pittsburgh, Pennsylvania",1999 (1869),www.nyse.com
+WMT,Walmart,Consumer Staples,Consumer Staples Merchandise Retail,"Bentonville, Arkansas",1962,www.nasdaq.com
+DIS,Walt Disney Company (The),Communication Services,Movies & Entertainment,"Burbank, California",1923,www.nyse.com
+WM,Waste Management,Industrials,Environmental & Facilities Services,"Houston, Texas",1968,www.nyse.com
+WAT,Waters Corporation,Health Care,Life Sciences Tools & Services,"Milford, Massachusetts",1958,www.nyse.com
+WEC,WEC Energy Group,Utilities,Electric Utilities,"Milwaukee, Wisconsin",1896,www.nyse.com
+WFC,Wells Fargo,Financials,Diversified Banks,"San Francisco, California",1852,www.nyse.com
+WELL,Welltower,Real Estate,Health Care REITs,"Toledo, Ohio",1970,www.nyse.com
+WST,West Pharmaceutical Services,Health Care,Health Care Supplies,"Exton, Pennsylvania",1923,www.nyse.com
+WDC,Western Digital,Information Technology,"Technology Hardware, Storage & Peripherals","San Jose, California",1970,www.nasdaq.com
+WY,Weyerhaeuser,Real Estate,Timber REITs,"Seattle, Washington",1900,www.nyse.com
+WSM,"Williams-Sonoma, Inc.",Consumer Discretionary,Homefurnishing Retail,"San Francisco, California",1956,www.nyse.com
+WMB,Williams Companies,Energy,Oil & Gas Storage & Transportation,"Tulsa, Oklahoma",1908,www.nyse.com
+WTW,Willis Towers Watson,Financials,Insurance Brokers,"London, United Kingdom",2016,www.nasdaq.com
+WDAY,"Workday, Inc.",Information Technology,Application Software,"Pleasanton, California",2005,www.nasdaq.com
+WYNN,Wynn Resorts,Consumer Discretionary,Casinos & Gaming,"Paradise, Nevada",2002,www.nasdaq.com
+XEL,Xcel Energy,Utilities,Multi-Utilities,"Minneapolis, Minnesota",1909,www.nasdaq.com
+XYL,Xylem Inc.,Industrials,Industrial Machinery & Supplies & Components,"White Plains, New York",2011,www.nyse.com
+YUM,Yum! Brands,Consumer Discretionary,Restaurants,"Louisville, Kentucky",1997,www.nyse.com
+ZBRA,Zebra Technologies,Information Technology,Electronic Equipment & Instruments,"Lincolnshire, Illinois",1969,www.nasdaq.com
+ZBH,Zimmer Biomet,Health Care,Health Care Equipment,"Warsaw, Indiana",1927,www.nyse.com
+ZTS,Zoetis,Health Care,Pharmaceuticals,"Parsippany, New Jersey",1952,www.nyse.com
