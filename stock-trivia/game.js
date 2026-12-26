@@ -335,8 +335,8 @@ function finish() {
 }
 
 /* ---------- daily: seven shared prompts, rare answers pay more ---------- */
-const PUBLIC = 'https://raw.githack.com/colinzadanosky/Fantasy/claude/sweet-brahmagupta-865cxk/stock-trivia/index.html';
-const SITE = /\.github\.io$|githack\.com$/.test(location.hostname) ? location.origin + location.pathname : PUBLIC;
+const PUBLIC = 'https://colinzadanosky.github.io/Fantasy/stock-trivia/';
+const SITE = /\.github\.io$/.test(location.hostname) ? location.origin + location.pathname : PUBLIC;
 const DAY0 = Date.UTC(2026, 11, 25); // daily number 1
 const today = () => { const d = new Date(); return Math.round((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - DAY0) / 864e5) + 1; };
 const rng = a => () => { a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
