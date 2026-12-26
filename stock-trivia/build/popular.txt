@@ -1,0 +1,138 @@
+SPOT|1|Spotify|Swedish company behind the world's most popular music streaming service
+SNAP|1|Snap|Owner of a disappearing-message app and AR Spectacles
+PINS|1|Pinterest|Visual discovery site where people save ideas to boards
+RBLX|1|Roblox|Platform where kids build and play each other's games using Robux
+GME|1|GameStop|Video game retailer at the center of the 2021 meme stock frenzy
+AMC|1|AMC Entertainment|Largest US movie theater chain and a former meme stock
+CAVA|1|CAVA|Fast-casual Mediterranean bowl chain based in Washington, D.C.
+SHAK|1|Shake Shack|Burger chain that began as a hot dog cart in Madison Square Park
+TOST||Toast|Boston maker of payment terminals and software for restaurants
+SNOW|1AS|Snowflake|Cloud data warehouse company from Bozeman, Montana
+NET|AYS|Cloudflare|Speeds up and protects a large share of the world's websites, using a wall of lava lamps for randomness
+U||Unity Software|Game engine maker used by most mobile game developers
+BABA|1A|Alibaba|Chinese e-commerce giant founded by Jack Ma
+TSM|1A|TSMC|World's largest contract chipmaker, based in Hsinchu
+NVO|1|Novo Nordisk|Danish drugmaker behind Ozempic and Wegovy
+TM|1|Toyota|World's largest automaker by sales
+SONY|1|Sony|Japanese maker of the PlayStation, image sensors, movies and music
+NIO||NIO|Chinese electric car maker known for battery swapping stations
+RACE|1|Ferrari|Italian supercar maker with a prancing horse logo
+HMC|1|Honda|Japanese maker of the Civic, motorcycles and lawnmowers
+UL|1|Unilever|London-based owner of Dove, Hellmann's and Axe
+BP|1|BP|London oil major behind the Deepwater Horizon spill
+SHEL|1|Shell|London-based oil major with a scallop logo
+AZN|1|AstraZeneca|Cambridge, England drugmaker known for cancer drugs such as Tagrisso
+GSK|1|GSK|British drugmaker behind the shingles vaccine Shingrix
+BUD|1|Anheuser-Busch InBev|World's largest brewer, owner of Stella Artois, Corona outside the US and Michelob Ultra
+DEO|1|Diageo|London-based owner of Johnnie Walker, Guinness and Smirnoff
+SAP|1AS|SAP|German maker of business planning software
+BIRK||Birkenstock|German maker of cork-footbed sandals
+ONON|1|On Holding|Swiss running shoe brand backed by Roger Federer
+YETI|1|YETI|Austin maker of premium coolers and tumblers
+PLNT|1|Planet Fitness|Low-cost gym chain that bills itself as a judgement-free zone
+M|1|Macy's|Department store chain famous for its Thanksgiving parade
+KSS|1|Kohl's|Wisconsin-based department store chain known for its cash coupons
+GAP|1|Gap Inc.|San Francisco owner of Old Navy, Banana Republic and Athleta
+ANF|1|Abercrombie & Fitch|Ohio clothing retailer that also owns Hollister
+AEO|1|American Eagle Outfitters|Pittsburgh clothing retailer that owns Aerie
+BBWI|1|Bath & Body Works|Seller of scented candles and lotions, once part of L Brands
+VSCO|1|Victoria's Secret|Lingerie retailer known for its Angels
+CHWY|1|Chewy|Online pet food and supplies retailer
+W|1|Wayfair|Boston online furniture retailer
+ETSY|1|Etsy|Online marketplace for handmade and vintage goods
+ROKU|1|Roku|TV streaming platform and maker of streaming sticks
+HIMS|1|Hims & Hers Health|Telehealth company selling hair loss, sexual health and weight loss treatments
+TDOC||Teladoc|Virtual doctor visit pioneer that bought Livongo
+LMND||Lemonade|Digital insurer that uses chatbots and gives leftover premiums to charity
+PATH|AS|UiPath|Robotic process automation software company founded in Romania
+AI|AS|C3.ai|Enterprise AI software company founded by Tom Siebel
+S|AYS|SentinelOne|Autonomous endpoint security company that competes with CrowdStrike
+IONQ|1|IonQ|Maryland quantum computing company using trapped ions
+JOBY||Joby Aviation|California developer of electric air taxis, backed by Toyota
+ACHR||Archer Aviation|Developer of the Midnight electric air taxi, backed by United Airlines
+OKLO|A|Oklo|Developer of small fast-fission reactors once chaired by Sam Altman
+SMR|A|NuScale Power|Oregon designer of small modular nuclear reactors
+NU|1|Nu Holdings|Brazilian digital bank with a purple credit card
+SE||Sea Limited|Singapore company behind Shopee and the game Free Fire
+CPNG||Coupang|South Korea's leading online retailer, known for Rocket Delivery
+RY||Royal Bank of Canada|Largest bank in Canada
+TD||Toronto-Dominion Bank|Canadian bank with a green armchair and many branches on the US East Coast
+ENB||Enbridge|Calgary pipeline company that moves a large share of North American crude
+BHP||BHP|World's largest mining company, based in Melbourne
+RIO||Rio Tinto|Anglo-Australian iron ore and copper miner
+VALE||Vale|Brazilian iron ore giant
+HSBC|1|HSBC|London bank with Asian roots and a red and white hexagon logo
+UBS|1|UBS|Swiss bank that rescued Credit Suisse
+BCS|1|Barclays|London bank with an eagle logo that bought parts of Lehman Brothers
+DB|1|Deutsche Bank|Frankfurt-based lender, the largest in Germany
+MFC||Manulife|Canadian insurer that owns John Hancock
+CNI||Canadian National Railway|Montreal-based railroad reaching from coast to coast and down to New Orleans
+CP||Canadian Pacific Kansas City|Only railroad linking Canada, the US and Mexico
+HOG|1|Harley-Davidson|Milwaukee motorcycle maker
+WHR|1|Whirlpool|Michigan maker of KitchenAid mixers and Maytag washers
+GT|1|Goodyear|Akron tire maker with a blimp
+LEVI|1|Levi Strauss|San Francisco maker of 501 jeans
+CPRI||Capri Holdings|Owner of Michael Kors and Jimmy Choo
+UAA|1|Under Armour|Baltimore athletic apparel company founded by Kevin Plank
+SKX|1|Skechers|California comfort footwear company
+VFC||VF Corporation|Owner of The North Face, Vans and Timberland
+COTY||Coty|Perfume and makeup company behind CoverGirl
+ELF|1|e.l.f. Beauty|Oakland maker of low-priced cosmetics that bought Rhode
+TAP|1|Molson Coors|Brewer of Miller Lite and Blue Moon
+SAM|1|Boston Beer|Maker of Samuel Adams and Truly
+BROS|1|Dutch Bros|Drive-thru coffee chain from Oregon
+WEN|1|Wendy's|Burger chain with square patties and Frosty desserts
+PZZA|1|Papa John's|Pizza chain with garlic dipping sauce
+QSR|1|Restaurant Brands International|Owner of Burger King, Tim Hortons and Popeyes
+EAT||Brinker International|Dallas-based owner of Chili's and Maggiano's
+SG||Sweetgreen|Salad chain testing robotic Infinite Kitchens
+CAG|1|Conagra Brands|Chicago maker of Slim Jim, Healthy Choice and Birds Eye
+BJ||BJ's Wholesale Club|Massachusetts-based membership warehouse chain, third behind Costco and Sam's Club
+ACI|1|Albertsons|Idaho supermarket company that owns Safeway and Vons
+DKS|1|Dick's Sporting Goods|Pittsburgh sporting goods chain that bought Foot Locker
+RH||RH|Luxury furniture retailer formerly known as Restoration Hardware
+FIGS||FIGS|Seller of stylish medical scrubs
+KMX|1|CarMax|Largest US used car retailer, known for no-haggle pricing
+AN||AutoNation|Florida-based chain of new and used car dealerships
+GWRE|S|Guidewire Software|Core systems software for property and casualty insurers
+HUBS|AS|HubSpot|Massachusetts inbound marketing software company
+FIG|1S|Figma|Browser-based design tool that Adobe tried to buy for $20 billion
+BOX|S|Box|Cloud content management company for businesses, led by Aaron Levie
+YELP|1|Yelp|Crowd-sourced review site for local businesses
+NYT|1|New York Times|Newspaper publisher that also owns Wordle and The Athletic
+WLY||Wiley|New Jersey publisher of the For Dummies books and research journals
+MSGS||Madison Square Garden Sports|Owner of the Knicks and Rangers
+MANU|1|Manchester United|English soccer club that plays at Old Trafford
+SIX|1|Six Flags|Roller coaster park operator that merged with Cedar Fair
+H|1|Hyatt|Chicago-based hotel company controlled by the Pritzker family
+AA|1|Alcoa|Pittsburgh aluminum and bauxite producer
+CLF||Cleveland-Cliffs|Ohio flat-rolled steelmaker that started out as an iron ore miner
+MOS||Mosaic|Florida-based phosphate and potash fertilizer producer
+B||Barrick Mining|Toronto gold and copper miner that switched its ticker from GOLD
+ALLY|1|Ally Financial|Online bank and auto lender that used to be GMAC
+WU|1|Western Union|Money transfer company that began with telegraphs
+HRB|1|H&R Block|Tax preparation chain based in Kansas City
+CC||Chemours|DuPont spinoff that makes Teflon and refrigerants
+FLR||Fluor|Texas engineering and construction firm that builds megaprojects
+TDW||Tidewater|Houston operator of vessels that serve offshore oil rigs
+RIG||Transocean|Largest offshore deepwater driller, whose Deepwater Horizon sank in 2010
+CRCL|1|Circle Internet Group|Issuer of the USDC stablecoin
+KVUE|1|Kenvue|Maker of Tylenol, Listerine and Band-Aid spun off from Johnson & Johnson
+LAZ||Lazard|Advisory investment bank and asset manager founded in New Orleans
+EVR||Evercore|Independent investment bank founded by Roger Altman
+JEF||Jefferies|New York investment bank led by Rich Handler
+TEVA||Teva Pharmaceutical|Israeli generic drug giant behind Copaxone
+ELAN||Elanco|Animal health company spun off from Eli Lilly
+SPCE|1|Virgin Galactic|Space tourism company founded by Richard Branson
+LUNR||Intuitive Machines|Houston company that landed the first private craft on the moon
+AXTA||Axalta|Maker of car paint and coatings, once part of DuPont
+WMS||Advanced Drainage Systems|Ohio maker of black corrugated plastic pipe
+TOL||Toll Brothers|Pennsylvania-based builder of luxury homes
+WSO||Watsco|Largest US distributor of air conditioning equipment
+RBA||RB Global|Heavy equipment auctioneer that bought IAA, formerly named Ritchie Bros.
+MLI||Mueller Industries|Maker of copper tube and fittings
+CHH||Choice Hotels|Franchisor of Comfort Inn, Quality Inn and Econo Lodge
+WH||Wyndham Hotels|Franchisor of Super 8, Days Inn and La Quinta
+VAC||Marriott Vacations|Timeshare company behind the Westin and Sheraton vacation clubs
+TNL||Travel + Leisure|Timeshare company that bought its name from a magazine
+FUBO||Fubo|Sports-focused live TV streaming service combined with Hulu + Live TV

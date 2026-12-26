@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Ticker trivia</title>
-<meta name="claude:search" content="A daily stock market trivia game. Everyone gets the same seven prompts, with 25 seconds each, and rarer S&P 500 and Nasdaq answers push a share price chart higher. Each game has its own tab. The other four: name as many tickers as possible, fill a ticker sheet, twist rules, and a multiple-choice quiz on what companies do. Deep green trading-board look. Also: rare-answer daily game, stock ticker quiz.">
+<meta name="claude:search" content="A daily stock market trivia game. Everyone gets the same seven prompts, with 25 seconds each, and rarer answers from every US-listed stock push a share price chart higher. Each game has its own tab. The other four: name as many stocks as possible by name or ticker, fill a ticker sheet, twist rules, and a multiple-choice quiz on what companies do. Deep green trading-board look. Also: rare-answer daily game, stock ticker quiz.">
 <meta name="description" content="Seven stock market prompts a day. Rare answers send your share price soaring.">
 <meta property="og:title" content="Ticker trivia"><meta property="og:type" content="website">
 <meta property="og:description" content="Seven stock market prompts a day. Rare answers send your share price soaring.">
@@ -80,8 +80,8 @@ footer{color:var(--soft);font-size:14px;border-top:1px solid var(--line)}footer 
 .low{color:#ff9a89}
 .ask{display:grid;gap:12px;margin-top:20px}
 .enter{display:flex;gap:8px}.enter button{flex:none}@media(max-width:480px){.enter button,.enter button.go{padding-inline:14px}}
-.enter input{font:700 clamp(24px,5vw,34px)/1.1 "Inter Tight",sans-serif;text-transform:uppercase;min-height:64px;background:#fff;color:#0c1f1b;border:0}
-.enter input::placeholder{text-transform:none;font-weight:500;color:#6a7f78}
+.enter input{font:700 clamp(20px,5vw,34px)/1.1 "Inter Tight",sans-serif;min-height:64px;background:#fff;color:#0c1f1b;border:0}
+.enter input::placeholder{font-weight:500;color:#6a7f78}
 .msg{min-height:26px;font-weight:500}.msg.bad{color:#ffb3a6}.msg.ok{color:var(--lime)}
 .rule{font-size:clamp(28px,5vw,46px)}
 .bar{height:6px;background:#002a24;border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;background:var(--lime)}
@@ -135,9 +135,9 @@ dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10p
   <section class="band" id="how"><ol><li><b>Answer in 25 seconds</b>Type a ticker or a company name that fits the prompt.</li><li><b>Go for the rare one</b>Each answer adds $5 to $100. The less known the company, the more you get.</li><li><b>Share your price</b>The top score is $700. New prompts arrive at midnight.</li></ol></section>
   </div>
   <section id="modes">
-    <form data-mode="blitz" hidden><div class="band green lead-in"><div><h1>Name them all</h1><p class="lead">Type as many ticker symbols as you can before the clock runs out.</p></div><div class="flaps" aria-hidden="true"><span class="flap">A</span><span class="flap">A</span><span class="flap">P</span><span class="flap">L</span></div></div><div class="band setup"><div class="opts"></div><div class="start"><button class="go">Start the clock</button><small></small></div></div></form>
+    <form data-mode="blitz" hidden><div class="band green lead-in"><div><h1>Name them all</h1><p class="lead">Name as many stocks as you can before the clock runs out. Company names and tickers both count.</p></div><div class="flaps" aria-hidden="true"><span class="flap">A</span><span class="flap">A</span><span class="flap">P</span><span class="flap">L</span></div></div><div class="band setup"><div class="opts"></div><div class="start"><button class="go">Start the clock</button><small></small></div></div></form>
     <form data-mode="sheet" hidden><div class="band green lead-in"><div><h1>Fill the sheet</h1><p class="lead">A page of tickers with blanks beside them. Write in every company. Small typos are forgiven.</p></div><div class="flaps" aria-hidden="true"><span class="flap">D</span><span class="flap">I</span><span class="flap">S</span><span class="flap">?</span></div></div><div class="band setup"><div class="opts"></div><div class="start"><button class="go">Get a sheet</button><small></small></div></div></form>
-    <form data-mode="twist" hidden><div class="band green lead-in"><div><h1>Name them with a twist</h1><p class="lead">The rule keeps changing: Nasdaq only, now industrials, now software, now AI. Give three that fit to clear each twist. You have 30 seconds for each.</p></div><div class="flaps" aria-hidden="true"><span class="flap">N</span><span class="flap">Y</span><span class="flap">S</span><span class="flap">E</span></div></div><div class="band setup"><div class="opts"></div><div class="start"><button class="go">Start the twists</button><small></small></div></div></form>
+    <form data-mode="twist" hidden><div class="band green lead-in"><div><h1>Name them with a twist</h1><p class="lead">Company names or tickers, but the rule keeps changing: Nasdaq only, now industrials, now software, now AI. Give three that fit to clear each twist. You have 30 seconds for each.</p></div><div class="flaps" aria-hidden="true"><span class="flap">N</span><span class="flap">Y</span><span class="flap">S</span><span class="flap">E</span></div></div><div class="band setup"><div class="opts"></div><div class="start"><button class="go">Start the twists</button><small></small></div></div></form>
     <form data-mode="learn" hidden><div class="band green lead-in"><div><h1>Who does this?</h1><p class="lead">Read what a company does and pick its name. Every answer comes with facts about all four choices.</p></div><div class="flaps" aria-hidden="true"><span class="flap">W</span><span class="flap">H</span><span class="flap">O</span><span class="flap">?</span></div></div><div class="band setup"><div class="opts"></div><div class="start"><button class="go">Start learning</button><small></small></div></div></form>
   </section>
   <footer class="band"><p id="about"></p></footer>
@@ -148,7 +148,7 @@ dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10p
     <div class="hud"><h1 id="title"></h1><div><small id="scoreLab"></small><div class="num" id="score">0</div></div><div id="clockBox"><small>Time left</small><div class="num" id="clock"></div></div><button type="button" id="quit">End round</button></div>
     <div class="ask" id="typing">
       <div id="twistBox" hidden><p id="twistInfo"></p><h2 class="rule" id="rule"></h2><div class="bar" style="margin-top:14px"><i id="ruleBar"></i></div></div>
-      <form class="enter" id="enter"><input type="text" id="guess" aria-label="Ticker symbol" placeholder="Type a ticker" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" maxlength="80"><button class="go">Enter</button><button type="button" id="skip" hidden>Skip</button></form>
+      <form class="enter" id="enter"><input type="text" id="guess" aria-label="Company or ticker" placeholder="Company or ticker" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="80"><button class="go">Enter</button><button type="button" id="skip" hidden>Skip</button></form>
       <p class="msg" id="msg" aria-live="polite"></p>
     </div>
     <svg id="price" role="img" aria-label="Your share price" hidden></svg>
