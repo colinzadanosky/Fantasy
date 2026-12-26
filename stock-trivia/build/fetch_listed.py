@@ -77,7 +77,7 @@ def add(t, ex, name, x, q):
     city = city.title() if city.isupper() else city
     hq = f"{city}, {STATE.get(x.get('state') or '', c) if c == 'United States' else c}" if city else ''
     if c == 'United States' and x.get('state') not in STATE: hq = ''
-    try: cap = round(float(q.get('marketCap') or 0) / 1e6)
+    try: cap = int(float(f"{float(q.get('marketCap') or 0) / 1e6:.3g}"))
     except ValueError: cap = 0
     size = x.get('market_cap') or ''
     seen[ex] += 1

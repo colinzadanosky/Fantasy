@@ -12,6 +12,7 @@ const { chromium } = require('playwright'); const path = require('path'); const 
   const opt = async (m, k, v) => { await open(m); await p.click(`#modes form[data-mode=${m}] label:has(input[name=${k}][value="${v}"])`); };
   const go = async m => { await open(m); assert.equal(await p.locator('#home form:visible').count(), 1); assert(!(await p.isVisible('#tabDaily'))); await p.click(`#modes form[data-mode=${m}] .go`); };
   await shot('home');
+  assert.match(await p.textContent('#fresh'), /Stocks updated \w+ \d+/);
   // daily: same prompts for a seed, answers by name and ticker, reload, results, sharing
   console.log('daily set:', await p.evaluate(() => { const a = TT.prompts(1), b = TT.prompts(1); if (a.some((r, i) => r !== b[i]) || new Set(a).size !== 7) throw Error('prompts differ'); for (let d = 1; d < 400; d++) if (TT.prompts(d).some(r => !r)) throw Error('hole on day ' + d); return a.map(r => r.text); }));
   await p.click('#playDaily');

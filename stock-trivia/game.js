@@ -185,6 +185,7 @@ const RULES = [
   ...'ACMST'.split('').map(l => R(2, `Ticker starts with ${l}`, c => c.t[0] === l, c => 'starts with ' + c.t[0])),
   R(2, 'Based outside the United States', c => c.co ? c.co !== 'United States' : undefined, c => c.hq ? 'based in ' + c.hq : 'a US company'),
   R(2, 'Went public in 2020 or later', c => c.ipo ? c.ipo >= 2020 : c.y && c.y < 1990 ? false : undefined, c => c.ipo ? 'public since ' + c.ipo : born(c)),
+  R(3, `Went public in ${+AS_OF.slice(0, 4) - 1} or later`, c => c.ipo ? c.ipo >= +AS_OF.slice(0, 4) - 1 : c.y && c.y < 1990 ? false : undefined, c => c.ipo ? 'public since ' + c.ipo : born(c)),
   R(2, 'Worth more than $100 billion', worthy(c => c.cap >= 1e5), money), R(2, 'Worth less than $2 billion', worthy(c => c.cap < 2000), money),
   R(3, 'A bank worth less than $10 billion', worthy(c => c.cap < 1e4 && known(banks)(c)), c => banks(c) ? money(c) : about(c)), R(3, 'A biotech or drugmaker based outside the US', known(c => drugs(c) && c.co && c.co !== 'United States')),
   R(3, 'Software and on the Nasdaq', known(both(soft, nasdaq))), R(3, 'Software but on the NYSE', known(both(soft, nyse))), R(3, 'AI-related but not a chip company', known(c => ai(c) && !chips(c))), R(3, 'AI-related and on the NYSE', known(both(ai, nyse))),
@@ -495,6 +496,7 @@ function showDaily() {
   const st = store.get('streak', { last: 0, run: 0 }), run = st.last >= d - 1 ? st.run : 0;
   const m = new Date(); const left = Math.ceil((new Date(m.getFullYear(), m.getMonth(), m.getDate() + 1) - m) / 6e4);
   $('streak').textContent = (run ? `${run}-day streak. ` : '') + (done ? `Next seven in ${left / 60 | 0}h ${left % 60}m.` : 'Free, no sign-up.');
+  $('fresh').textContent = `Stocks updated ${new Date(AS_OF + 'T12:00').toLocaleDateString('en-US', { month: 'long', day: 'numeric' })}.` + (NEW.length ? ` New tickers: ${NEW.slice(0, 5).map(t => `${CO.find(c => c.t === t).n} (${t})`).join(', ')}.` : '');
 }
 $('playDaily').addEventListener('click', () => {
   const d = today(); if (record(d).length < 7) return start('daily', { day: d });
@@ -523,5 +525,13 @@ addEventListener('hashchange', route);
 const redraw = new ResizeObserver(() => { if (!$('home').hidden) showDaily(); else if (G?.mode === 'daily' && !G.over) chart($('price'), G.shown ? G.res : G.res.slice(0, -1)); });
 redraw.observe(document.body);
 route();
+// A tab left open moves on to the next day's game, and picks up new stock data when you come back to it.
+const opened = Date.now(); let shownDay = today();
+function roll() {
+  if ($('home').hidden || document.hidden) return;
+  if (Date.now() - opened > 432e5 && location.protocol === 'https:') return location.reload();
+  if (tab === 'daily') { if (shownDay !== today()) { shownDay = today(); showBest(); } showDaily(); }
+}
+setInterval(roll, 3e4); addEventListener('visibilitychange', roll);
 self.TT = { start, nameFits, resolve, QUIZ, wrongPicks, prompts, worth, fits, BY, RULES, CO, get G() { return G; } }; // used by build/test.js
 }

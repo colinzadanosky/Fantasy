@@ -34,7 +34,7 @@ input[type=text],select{min-height:44px;width:100%;border:1px solid var(--line);
 .hero h1{font-size:clamp(38px,6vw,52px)}
 .lead{font-size:18px;margin-top:14px;max-width:44ch;color:#e3efe9}
 #dare{margin-top:16px;color:var(--lime);font-weight:600}
-.hero .tools{margin-top:22px}#streak{margin-top:16px;font-size:15px;color:#c4dbd2}
+.hero .tools{margin-top:22px}#streak,#fresh{margin-top:16px;font-size:15px;color:#c4dbd2}
 button.big{font-size:19px;min-height:54px}
 .panel{background:#002a24;border-radius:10px;padding:clamp(14px,2.4vw,24px);display:grid;gap:18px}
 .flaps{display:flex;gap:4px;flex-wrap:wrap}
@@ -129,6 +129,7 @@ dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10p
       <p id="dare" hidden></p>
       <div class="tools"><button type="button" class="go big" id="playDaily"></button><button type="button" id="practice">Practice run</button></div>
       <p id="streak"></p>
+      <p id="fresh"></p>
     </div>
     <div class="panel"><div class="flaps" id="dayFlaps" aria-hidden="true"></div><svg id="homeChart" role="img" aria-label="Today's share price chart"></svg></div>
   </section>
