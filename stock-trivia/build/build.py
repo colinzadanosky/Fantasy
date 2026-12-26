@@ -60,6 +60,8 @@ for l in open(H/'nasdaq_extra.txt'):
     assert t not in sp, t
     co.append(dict(t=t, n=n, s=s, i=i, x='Nasdaq', sp=0, f=f, hq='', y=0, d=d, a=ALIAS.get(t, [])))
     print(t, '|', n, '|', nq[t][:60])
+views = {r['ticker']: int(r['views']) for r in csv.DictReader(open(H/'views.csv'))}
+for c in co: c['v'] = views[c['t']]
 have = {c['t'] for c in co}
 # Descriptions must not give the name away.
 GENERIC = set('the general american united first group energy international technologies systems global financial bank data digital water power health capital airlines air old public real texas southern western electric applied new best home packaging'.split())

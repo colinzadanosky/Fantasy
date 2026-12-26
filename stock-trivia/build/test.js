@@ -8,9 +8,22 @@ const { chromium } = require('playwright'); const path = require('path'); const 
   await p.goto('file://' + path.resolve(__dirname, '../index.html'));
   const shot = async n => { if (shots) await p.screenshot({ path: `${shots}/${n}.png` }); };
   const type = async t => { await p.fill('#guess', t); await p.press('#guess', 'Enter'); return p.textContent('#msg'); };
-  const opt = (m, k, v) => p.click(`#modes form[data-mode=${m}] label:has(input[name=${k}][value="${v}"])`);
-  const go = m => p.click(`#modes form[data-mode=${m}] .go`);
-  await p.click('#board button'); await shot('home');
+  const TAB = { blitz: 'name-all', sheet: 'sheet', twist: 'twist', learn: 'learn' }, open = async m => { await p.click(`.tabs a[href='#${TAB[m]}']`); await p.waitForSelector(`form[data-mode=${m}]:visible`); };
+  const opt = async (m, k, v) => { await open(m); await p.click(`#modes form[data-mode=${m}] label:has(input[name=${k}][value="${v}"])`); };
+  const go = async m => { await open(m); assert.equal(await p.locator('#home form:visible').count(), 1); assert(!(await p.isVisible('#tabDaily'))); await p.click(`#modes form[data-mode=${m}] .go`); };
+  await shot('home');
+  // daily: same prompts for a seed, answers by name and ticker, reload, results, sharing
+  console.log('daily set:', await p.evaluate(() => { const a = TT.prompts(1), b = TT.prompts(1); if (a.some((r, i) => r !== b[i]) || new Set(a).size !== 7) throw Error('prompts differ'); for (let d = 1; d < 800; d++) if (TT.prompts(d).some(r => !r)) throw Error('hole on day ' + d); return a.map(r => r.text); }));
+  await p.click('#playDaily');
+  const best7 = by => p.evaluate(by => { const r = TT.G.rule, a = TT.fits(r).filter(c => !TT.G.used.has(c.t.replace(/[^A-Z]/g, ''))).sort((x, y) => TT.worth(r, y) - TT.worth(r, x)); const c = a[by === 'n' ? 0 : a.length - 1]; return by === 'n' ? c.n : c.t; }, by);
+  await p.fill('#guess', 'zzqqy'); await p.press('#guess', 'Enter'); assert.match(await p.textContent('#msg'), /Can't find/); await shot('daily');
+  await p.fill('#guess', await best7('n')); await p.press('#guess', 'Enter'); await shot('daily-reveal'); assert(+(await p.textContent('#score')).slice(1) >= 60);
+  await p.click('#onward'); await p.reload(); assert.equal(await p.textContent('#playDaily'), "Finish today's game"); await p.click('#playDaily'); assert.match(await p.textContent('#twistInfo'), /3 of 7/);
+  await p.evaluate(() => { TT.G.ruleEnd = Date.now(); }); await p.waitForSelector('#onward'); assert.match(await p.textContent('#reveal'), /No answer/); await p.click('#onward');
+  for (let i = 4; i <= 7; i++) { await p.fill('#guess', await best7(i % 2 ? 'n' : 't')); await p.press('#guess', 'Enter'); await p.click('#onward'); }
+  console.log(await p.inputValue('#shareBox')); await shot('daily-res'); await p.click('#back'); await shot('home-done');
+  assert.equal(await p.textContent('#playDaily'), "See today's result"); await p.click('#playDaily'); assert.match(await p.textContent('#resSub'), /1-day streak/); await p.click('#back');
+  await p.goto('about:blank'); await p.goto('file://' + path.resolve(__dirname, '../index.html') + '#c-12345-321'); assert.match(await p.textContent('#dare'), /321/); await p.click('#practice'); await p.click('#quit'); assert.match(await p.textContent('#resSub'), /still ahead/); await p.click('#back');
   // name matching
   const bad = await p.evaluate(() => {
     const f = (g, t) => TT.nameFits(g, TT.BY.get(t)), out = [];
@@ -22,7 +35,7 @@ const { chromium } = require('playwright'); const path = require('path'); const 
   });
   console.log('matching problems:', bad);
   // blitz
-  await go('blitz');
+  await open('blitz'); await shot('tab-blitz'); await open('learn'); await shot('tab-learn'); await go('blitz');
   console.log(await type('aapl'), '|', await type('AAPL'), '|', await type('brk.b'), '|', await type('zzzzq'), '|', await type('msft, nvda jpm cat'));
   assert.equal(await p.textContent('#score'), '6'); await shot('blitz');
   await p.click('#quit'); await shot('blitz-res'); assert(await p.isVisible('#res')); await p.click('#back');
@@ -55,10 +68,12 @@ const { chromium } = require('playwright'); const path = require('path'); const 
   }
   assert.equal(await p.textContent('#resHead'), '8 of 10 correct'); await p.click('#drill'); assert.match(await p.textContent('#title'), /1 of 2/); await p.click('#quit'); await p.click('#back');
   await opt('learn', 'dir', 'desc'); await opt('learn', 'level', 'study'); await go('learn'); await p.click('#choices button'); await shot('learn-desc'); await p.click('#quit'); await p.click('#back');
+  // switching tabs mid-round leaves the round and keeps the address
+  await go('blitz'); await type('AAPL'); await open('sheet'); assert(await p.isVisible('form[data-mode=sheet]')); assert.match(p.url(), /#sheet$/); await p.goBack(); await p.waitForSelector('form[data-mode=blitz]:visible'); await p.click(".tabs a[href='#daily']"); await p.waitForSelector('#tabDaily:visible');
   // phone + dark
   await p.setViewportSize({ width: 360, height: 740 }); await p.emulateMedia({ colorScheme: 'dark' });
   const wide = async n => { const w = await p.evaluate(() => document.documentElement.scrollWidth); if (w > 360) console.log('TOO WIDE', n, w); await shot('m-' + n); };
-  await wide('home'); for (const m of ['blitz', 'sheet', 'twist', 'learn']) { await go(m); await wide(m); if (m === 'learn') { await p.click('#choices button'); await wide('learn2'); } await p.click('#quit'); await wide(m + '-res'); await p.click('#back'); }
+  await wide('home'); await p.click('#practice'); await wide('daily'); await p.click('#skip'); await wide('daily-reveal'); await p.click('#quit'); await wide('daily-res'); await p.click('#back'); for (const m of ['blitz', 'sheet', 'twist', 'learn']) { await open(m); await wide('tab-' + m); await go(m); await wide(m); if (m === 'learn') { await p.click('#choices button'); await wide('learn2'); } await p.click('#quit'); await wide(m + '-res'); await p.click('#back'); }
   console.log('page errors:', errs); assert.equal(errs.length, 0); assert.equal(bad.length, 0);
   console.log('all passed'); await b.close();
 })().catch(e => { console.error(e); process.exit(1); });

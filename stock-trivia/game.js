@@ -56,46 +56,44 @@ function pool(o) {
   return p;
 }
 
-/* ---------- home board ---------- */
-function deal() {
-  const row = shuffle(QUIZ.filter(c => has(c, '1') && c.t.length <= 4)).slice(0, 5);
-  $('board').innerHTML = row.map(c => `<button type="button" data-t="${esc(c.t)}" aria-label="${esc(c.t)}, show company"><span class="flaps">${c.t.padEnd(4).split('').map(l => `<span class="flap">${esc(l)}</span>`).join('')}</span><span class="name">Who is it?</span></button>`).join('');
-}
-$('board').addEventListener('click', e => {
-  const b = e.target.closest('button'); if (!b) return;
-  const c = BY.get(symKey(b.dataset.t)); b.classList.add('shown'); b.querySelector('.name').textContent = c.n; b.setAttribute('aria-label', c.t + ', ' + c.n);
-});
-$('deal').addEventListener('click', deal);
-$('about').textContent = `${CO.filter(c => c.sp).length} S&P 500 stocks and ${[...BY.values()].filter(c => c.x === 'Nasdaq').length.toLocaleString('en-US')} Nasdaq listings, as of ${new Date(AS_OF + 'T12:00').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}. Sectors follow the S&P 500 list on Wikipedia; Nasdaq listings come from the exchange's symbol directory. "Software", "AI-related" and "Household names" are this game's own lists. Scores stay in this browser. For learning, not investment advice.`;
+/* ---------- home ---------- */
+$('about').textContent = `${CO.filter(c => c.sp).length} S&P 500 stocks and ${[...BY.values()].filter(c => c.x === 'Nasdaq').length.toLocaleString('en-US')} Nasdaq listings, as of ${new Date(AS_OF + 'T12:00').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}. Sectors follow the S&P 500 list on Wikipedia; Nasdaq listings come from the exchange's symbol directory. "Software", "AI-related" and "Household names" are this game's own lists. In the daily game, how rare an answer is comes from Wikipedia page views, not from what other players typed. Scores stay in this browser. For learning, not investment advice.`;
 
 /* ---------- round plumbing ---------- */
 let G = null, tick = 0;
 function view(id) { for (const v of ['home', 'play', 'res']) $(v).hidden = v !== id; scrollTo(0, 0); }
-const TITLES = { blitz: 'Name them all', sheet: 'Fill the sheet', twist: 'Name them with a twist', learn: 'Who does this?' };
+const TITLES = { blitz: 'Name them all', sheet: 'Fill the sheet', twist: 'Name them with a twist', learn: 'Who does this?', daily: 'Daily' };
 function start(mode, o, list) {
   clearInterval(tick);
   G = { mode, o, list, score: 0, got: [], used: new Set(), over: false, end: +o.min ? Date.now() + o.min * 60000 : 0 };
   view('play');
   $('title').textContent = TITLES[mode];
-  $('scoreLab').textContent = { blitz: 'Named', sheet: 'Correct', twist: 'Points', learn: 'Correct' }[mode];
+  $('scoreLab').textContent = { blitz: 'Named', sheet: 'Correct', twist: 'Points', learn: 'Correct', daily: 'Share price' }[mode];
   $('clockBox').hidden = !G.end;
   $('typing').hidden = mode === 'sheet' || mode === 'learn';
-  $('twistBox').hidden = $('skip').hidden = mode !== 'twist';
+  $('twistBox').hidden = $('skip').hidden = mode !== 'twist' && mode !== 'daily';
+  $('price').toggleAttribute('hidden', mode !== 'daily'); $('reveal').hidden = true;
+  $('guess').placeholder = mode === 'daily' ? 'Ticker or name' : 'Type a ticker'; $('guess').style.textTransform = mode === 'daily' ? 'none' : '';
   $('q').hidden = $('learnBox').hidden = mode !== 'learn';
   $('sheetBox').hidden = mode !== 'sheet';
-  $('got').hidden = $('typing').hidden; $('got').innerHTML = '<li class="empty">Your answers will land here.</li>';
+  $('got').hidden = $('typing').hidden || mode === 'daily'; $('got').innerHTML = '<li class="empty">Your answers will land here.</li>';
   $('guess').value = ''; say('');
-  ({ blitz() {}, sheet: startSheet, twist: startTwist, learn: startLearn })[mode]();
+  ({ blitz() {}, sheet: startSheet, twist: startTwist, learn: startLearn, daily: startDaily })[mode]();
   setScore(); beat(); tick = setInterval(beat, 200);
   if (!$('typing').hidden) $('guess').focus();
 }
-function setScore() { $('score').textContent = G.mode === 'sheet' ? `${G.score}/${G.rows.length}` : G.mode === 'learn' ? `${G.score}/${G.done}` : G.score; }
+function setScore() { $('score').textContent = G.mode === 'daily' ? '$' + G.score : G.mode === 'sheet' ? `${G.score}/${G.rows.length}` : G.mode === 'learn' ? `${G.score}/${G.done}` : G.score; }
 function beat() {
   if (!G || G.over) return;
   if (G.end) {
     const left = Math.max(0, Math.ceil((G.end - Date.now()) / 1000));
     $('clock').textContent = mmss(left); $('clock').classList.toggle('low', left <= 10);
     if (!left) return finish();
+  }
+  if (G.mode === 'daily' && !G.shown) {
+    const left = G.ruleEnd - Date.now();
+    $('ruleBar').style.width = Math.max(0, left / 250) + '%';
+    if (left <= 0) reveal(null);
   }
   if (G.mode === 'twist') {
     const left = G.ruleEnd - Date.now();
@@ -106,12 +104,12 @@ function beat() {
 function say(t, k = '') { $('msg').textContent = t; $('msg').className = 'msg ' + k; }
 $('quit').addEventListener('click', () => finish());
 $('finish').addEventListener('click', () => finish());
-$('back').addEventListener('click', () => { G = null; view('home'); showBest(); });
-$('again').addEventListener('click', () => start(G.mode, G.o));
+$('back').addEventListener('click', () => openTab(tab));
+$('again').addEventListener('click', () => G.mode === 'daily' ? practice() : start(G.mode, G.o));
 $('drill').addEventListener('click', () => { const l = G.missed; start('learn', { ...(saved.learn || {}), size: l.length, dir: G.o.dir === 'desc' ? 'desc' : 'name', level: 'all', sector: '' }, l); });
 
 /* ---------- typing modes ---------- */
-$('enter').addEventListener('submit', e => { e.preventDefault(); for (const w of $('guess').value.split(/[\s,;]+/)) if (w && G && !G.over) tryTicker(w); $('guess').value = ''; $('guess').focus(); });
+$('enter').addEventListener('submit', e => { e.preventDefault(); if (G?.mode === 'daily') { tryDaily($('guess').value.trim()); return; } for (const w of $('guess').value.split(/[\s,;]+/)) if (w && G && !G.over) tryTicker(w); $('guess').value = ''; $('guess').focus(); });
 function tryTicker(raw) {
   const k = symKey(raw), c = BY.get(k);
   if (!c) return miss(`${raw.toUpperCase()} isn't an S&P 500 or Nasdaq ticker.`);
@@ -192,7 +190,7 @@ function nextRule() {
   $('rule').textContent = G.rule.text; info();
 }
 function info() { $('twistInfo').textContent = `Twist ${G.log.length}: ${G.hits} of 3`; }
-$('skip').addEventListener('click', () => { nextRule(); say('Skipped.'); $('guess').focus(); });
+$('skip').addEventListener('click', () => { if (G.mode === 'daily') return reveal(null); nextRule(); say('Skipped.'); $('guess').focus(); });
 
 /* ---------- company name matching ---------- */
 const DROP = /\b(inc|incorporated|corp|corporation|company|co|plc|ltd|limited|the|holdings|holding|group|class [abc])\b/g;
@@ -300,6 +298,8 @@ function bars(cs) {
 }
 function finish() {
   if (!G || G.over) return;
+  $('share').hidden = true; $('again').textContent = 'Play again'; $('again').className = 'go';
+  if (G.mode === 'daily') return dailyResults();
   if (G.mode === 'sheet') G.rows.forEach((_, i) => { if (!G.state[i]) check(i); });
   if (G.over) return; // the last check can complete the sheet by itself
   G.over = true; clearInterval(tick);
@@ -334,6 +334,141 @@ function finish() {
   view('res'); $('again').focus({ preventScroll: true });
 }
 
-deal(); showBest();
-self.TT = { nameFits, BY, RULES, CO, get G() { return G; } }; // used by build/test.js
+/* ---------- daily: seven shared prompts, rare answers pay more ---------- */
+const PUBLIC = 'https://raw.githack.com/colinzadanosky/Fantasy/claude/sweet-brahmagupta-865cxk/stock-trivia/index.html';
+const SITE = /\.github\.io$|githack\.com$/.test(location.hostname) ? location.origin + location.pathname : PUBLIC;
+const DAY0 = Date.UTC(2026, 11, 25); // daily number 1
+const today = () => { const d = new Date(); return Math.round((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - DAY0) / 864e5) + 1; };
+const rng = a => () => { a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+const fits = r => CO.filter(c => r.ok(c) === true);
+function prompts(seed) {
+  const rand = rng(seed * 7919), out = [];
+  for (const lv of [1, 1, 1, 2, 2, 3, 3]) { const c = RULES.filter(r => r.lv === lv && !out.includes(r) && fits(r).length >= 10); out.push(c[rand() * c.length | 0]); }
+  return out;
+}
+// $5 for the best-known company that fits, $100 for the least known. Household names stop at $60.
+function worth(r, c) {
+  if (c.rest) return 90;
+  const all = fits(r), p = Math.round(5 + 95 * all.filter(o => o.v > c.v).length / (all.length - 1));
+  return Math.min(p, has(c, '1') ? 60 : 100);
+}
+const tier = p => p >= 90 ? 'Hidden gem' : p >= 60 ? 'Deep cut' : p >= 30 ? 'Solid pick' : p ? 'Everyone says that one' : 'No answer';
+const cell = p => p >= 75 ? '🟩' : p >= 40 ? '🟨' : p ? '🟥' : '⬛';
+function chart(svg, res) {
+  const W = svg.clientWidth, H = svg.clientHeight; if (!W) return;
+  const sum = [0]; for (const x of res) sum.push(sum.at(-1) + x.p);
+  const top = Math.max(300, Math.min(700, Math.ceil(sum.at(-1) / 100) * 100 + 100)), X = i => 14 + i * (W - 74) / 7, Y = v => H - 16 - v / top * (H - 44);
+  const pts = sum.map((v, i) => X(i) + ',' + Y(v)), n = sum.length - 1;
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  svg.innerHTML = [...Array(8)].map((_, i) => `<line x1="${X(i)}" x2="${X(i)}" y1="14" y2="${H - 16}" stroke="#0f5f51"/>`).join('') +
+    `<polygon points="${X(0)},${H - 16} ${pts.join(' ')} ${X(n)},${H - 16}" fill="#0f5f51"/><polyline points="${pts.join(' ')}" fill="none" stroke="#e6f5c8" stroke-width="4" stroke-linejoin="round"/><circle cx="${X(n)}" cy="${Y(sum[n])}" r="7" fill="#ff6f59"/><text class="end" x="${X(n) + 12}" y="${Y(sum[n]) - 8}">$${sum[n]}</text>`;
+}
+const total = res => res.reduce((a, x) => a + x.p, 0);
+const record = d => { const r = store.get('day' + d, null); return Array.isArray(r) ? r : []; };
+function practice(seed = 1e4 + (Math.random() * 9e5 | 0), beatIt) { start('daily', { seed, beatIt }); }
+function startDaily() {
+  G.day = G.o.day; G.set = prompts(G.day || G.o.seed);
+  G.res = G.day ? record(G.day) : [];
+  for (const x of G.res) if (x.t) G.used.add(symKey(x.t));
+  $('title').textContent = G.day ? 'Daily number ' + G.day : 'Practice run';
+  G.score = total(G.res); prompt7();
+}
+function prompt7() {
+  const i = G.res.length; G.rule = G.set[i]; G.shown = false; G.ruleEnd = Date.now() + 25000;
+  G.res.push({ t: '', p: 0 }); keep(); // counts as played from here, so a reload can't replay it
+  $('typing').hidden = false; $('reveal').hidden = true; say(''); $('guess').value = '';
+  $('rule').textContent = G.rule.text; $('twistInfo').textContent = `Prompt ${i + 1} of 7`;
+  setScore(); chart($('price'), G.res.slice(0, -1)); $('guess').focus();
+}
+function keep() { if (G.day) store.set('day' + G.day, G.res); }
+function resolve(raw) {
+  const c = BY.get(symKey(raw)), g = norm(raw);
+  if (c && !c.rest) return c;
+  const cand = CO.filter(o => nameFits(raw, o)), hit = cand.find(o => G.rule.ok(o)) || cand[0];
+  if (c && !(hit && FORMS.get(hit).includes(g))) return c;
+  return hit;
+}
+function tryDaily(raw) {
+  if (!raw || G.shown || G.over) return;
+  const c = resolve(raw); $('guess').value = '';
+  if (!c) return say(`Can't find "${raw}" in the S&P 500 or on the Nasdaq. Try again.`, 'bad');
+  if (G.used.has(symKey(c.t))) return say(`You already used ${c.n} today.`, 'bad');
+  const r = G.rule.ok(c);
+  if (r === undefined) return say(`${c.t} (${c.n}) is real, but this game has no such details for it. Try another.`, 'bad');
+  if (!r) return say(`${c.n}: ${G.rule.why(c)}. Doesn't fit, try another.`, 'bad');
+  reveal(c);
+}
+const linkTo = c => `${esc(c.n)} (${esc(c.t)})`;
+const ends = r => { const a = fits(r).sort((x, y) => worth(r, y) - worth(r, x) || x.v - y.v); return [a[0], a.at(-1)]; };
+function reveal(c) {
+  G.shown = true; const p = c ? worth(G.rule, c) : 0;
+  if (c) G.used.add(symKey(c.t));
+  G.res[G.res.length - 1] = { t: c ? c.t : '', p }; keep(); G.score = total(G.res);
+  $('typing').hidden = true; setScore(); chart($('price'), G.res);
+  const [rare, plain] = ends(G.rule), last = G.res.length === 7;
+  $('reveal').innerHTML = `<div class="gain${p ? '' : ' zero'}">+$${p}</div><h2>${c ? linkTo(c) + '. ' : ''}${tier(p)}.</h2>${c?.d ? `<p>${esc(c.d)}.</p>` : ''}
+    ${c === rare ? '<p>That was the rarest answer on the board.</p>' : `<p><b>Worth the most:</b> ${linkTo(rare)}. ${esc(rare.d)}.</p>`}<p><b>Most obvious:</b> ${linkTo(plain)}.</p><button type="button" class="go" id="onward">${last ? 'See your result' : 'Next prompt'}</button>`;
+  $('reveal').hidden = false; $('onward').addEventListener('click', () => last ? finish() : prompt7()); $('onward').focus({ preventScroll: true });
+}
+function shareText() {
+  const s = total(G.res), line = G.res.map(x => cell(x.p)).join('');
+  return G.day ? `Ticker trivia ${G.day}: $${s} of $700\n${line}\n${SITE}` : `I hit $${s} of $700 on Ticker trivia. Beat me on the same seven prompts:\n${line}\n${SITE}#c-${G.o.seed}-${s}`;
+}
+function dailyResults() {
+  while (G.res.length < 7) G.res.push({ t: '', p: 0 });
+  keep(); G.over = true; clearInterval(tick);
+  const s = G.score = total(G.res), st = store.get('streak', { last: 0, run: 0, best: 0, played: 0, high: 0 });
+  if (G.day && st.last < G.day) { st.run = st.last === G.day - 1 ? st.run + 1 : 1; st.last = G.day; st.best = Math.max(st.best, st.run); st.played++; st.high = Math.max(st.high, s); store.set('streak', st); }
+  $('resHead').textContent = `Your price closed at $${s}`;
+  const b = G.o.beatIt;
+  $('resSub').textContent = G.day ? `${G.res.map(x => cell(x.p)).join('')} ${st.run}-day streak. Highest close $${st.high}.` : b === undefined ? 'Send the link to give a friend these same seven prompts.' : s > b ? `You beat your friend's $${b}.` : s === b ? `A tie with your friend at $${b}.` : `Your friend is still ahead with $${b}.`;
+  $('share').hidden = false; $('share').textContent = G.day ? 'Share result' : 'Challenge a friend'; $('again').textContent = 'Practice run'; $('again').className = ''; $('drill').hidden = true;
+  $('body').innerHTML = `<div><label class="lab" for="shareBox">Your result to share</label><textarea id="shareBox" rows="6" readonly>${esc(shareText())}</textarea></div><div><h2>Your seven answers</h2><ul class="lines">${G.res.map((x, i) => {
+    const r = G.set[i], c = x.t && BY.get(symKey(x.t)), [rare] = ends(r);
+    return `<li><span class="num">$${x.p}</span><div><b>${esc(r.text)}</b><p>${c ? `You said ${linkTo(c)}. ` : 'No answer. '}${c === rare ? 'That was the rarest one.' : `Rarest: ${linkTo(rare)}. ${esc(rare.d)}.`}</p></div></li>`; }).join('')}</ul></div>`;
+  view('res'); $('share').focus({ preventScroll: true });
+}
+$('share').addEventListener('click', async () => {
+  const text = shareText(), b = $('share');
+  if (navigator.share && matchMedia('(pointer: coarse)').matches) { try { await navigator.share({ text }); return; } catch (e) { if (e.name === 'AbortError') return; } }
+  try { await navigator.clipboard.writeText(text); b.textContent = 'Copied'; } catch { $('shareBox').select(); b.textContent = 'Press copy below'; }
+});
+let dare = null;
+function showDaily() {
+  const d = today(), r = record(d), done = r.length === 7 && store.get('streak', {}).last >= d;
+  $('dayFlaps').innerHTML = ('DAY' + d).split('').map(l => `<span class="flap">${l}</span>`).join('');
+  $('playDaily').textContent = done ? "See today's result" : r.length ? "Finish today's game" : "Play today's seven";
+  chart($('homeChart'), r);
+  const st = store.get('streak', { last: 0, run: 0 }), run = st.last >= d - 1 ? st.run : 0;
+  const m = new Date(); const left = Math.ceil((new Date(m.getFullYear(), m.getMonth(), m.getDate() + 1) - m) / 6e4);
+  $('streak').textContent = (run ? `${run}-day streak. ` : '') + (done ? `Next seven in ${left / 60 | 0}h ${left % 60}m.` : 'Free, no sign-up.');
+}
+$('playDaily').addEventListener('click', () => {
+  const d = today(); if (record(d).length < 7) return start('daily', { day: d });
+  G = { mode: 'daily', o: { day: d }, day: d, set: prompts(d), res: record(d), used: new Set() }; dailyResults();
+});
+$('practice').addEventListener('click', () => dare ? practice(dare[0], dare[1]) : practice());
+function readDare() {
+  const m = /^#c-(\d{1,7})-(\d{1,3})$/.exec(location.hash); dare = m && [+m[1], +m[2]];
+  $('dare').hidden = !dare; $('practice').textContent = dare ? 'Take the challenge' : 'Practice run';
+  if (dare) $('dare').textContent = `A friend closed at $${dare[1]}. Can you beat it on the same seven prompts?`;
+}
+
+/* ---------- tabs: each game has its own address ---------- */
+const TABS = { daily: 'daily', 'name-all': 'blitz', sheet: 'sheet', twist: 'twist', learn: 'learn' };
+let tab = 'daily';
+function openTab(t) { // leaves any round in progress; the daily game picks up where it stopped
+  clearInterval(tick); G = null; tab = t;
+  $('tabDaily').hidden = t !== 'daily';
+  for (const f of document.querySelectorAll('#modes form')) f.hidden = f.dataset.mode !== TABS[t];
+  for (const a of document.querySelectorAll('.tabs a')) a.hash === '#' + t ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
+  view('home'); showBest(); showDaily();
+}
+const route = () => { readDare(); openTab(Object.hasOwn(TABS, location.hash.slice(1)) ? location.hash.slice(1) : 'daily'); };
+document.querySelector('nav').addEventListener('click', e => { const a = e.target.closest('a'); if (a && a.hash === location.hash) { e.preventDefault(); route(); } });
+addEventListener('hashchange', route);
+const redraw = new ResizeObserver(() => { if (!$('home').hidden) showDaily(); else if (G?.mode === 'daily' && !G.over) chart($('price'), G.shown ? G.res : G.res.slice(0, -1)); });
+redraw.observe(document.body);
+route();
+self.TT = { nameFits, prompts, worth, fits, BY, RULES, CO, get G() { return G; } }; // used by build/test.js
 }

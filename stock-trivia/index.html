@@ -3,7 +3,11 @@
 <head>
 <meta charset="utf-8">
 <title>Ticker trivia</title>
-<meta name="claude:search" content="A stock ticker trivia game covering the S&P 500 and Nasdaq. Players race to name as many tickers as possible, fill in a sheet matching tickers to company names, answer changing twist rules such as Nasdaq-only, software or AI stocks, and learn what companies do in a multiple-choice quiz. Deep green trading-board look. Also: stock market quiz, ticker symbol game, company flashcards.">
+<meta name="claude:search" content="A daily stock market trivia game. Everyone gets the same seven prompts, with 25 seconds each, and rarer S&P 500 and Nasdaq answers push a share price chart higher. Each game has its own tab. The other four: name as many tickers as possible, fill a ticker sheet, twist rules, and a multiple-choice quiz on what companies do. Deep green trading-board look. Also: rare-answer daily game, stock ticker quiz.">
+<meta name="description" content="Seven stock market prompts a day. Rare answers send your share price soaring.">
+<meta property="og:title" content="Ticker trivia"><meta property="og:type" content="website">
+<meta property="og:description" content="Seven stock market prompts a day. Rare answers send your share price soaring.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2300463c'/%3E%3Cpath d='M5 24l7-8 5 4 10-13' fill='none' stroke='%23e6f5c8' stroke-width='4'/%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700&family=Inter:wght@400;500;600&display=swap">
 <style>
@@ -25,23 +29,38 @@ button.go{background:var(--act);color:var(--onact);border-color:var(--act);font-
 button:hover{filter:brightness(1.08)}
 :focus-visible{outline:3px solid #ff6f59;outline-offset:2px}
 input[type=text],select{min-height:44px;width:100%;border:1px solid var(--line);border-radius:6px;background:var(--field);padding:8px 12px;font-size:16px}
-/* home board */
-.hero{display:grid;gap:24px}
-.hero h1{font-size:clamp(34px,6vw,52px)}
-.top{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:end}
-.top p{max-width:44ch;color:#d5e6df}
-#board{background:#002a24;border-radius:10px;padding:clamp(10px,2vw,20px);display:grid;gap:8px}
-#board button{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(8px,2vw,20px);border:0;padding:0;text-align:left;min-height:0;align-items:stretch;border-radius:5px}
-.flaps{display:flex;gap:3px}
-.flap{width:clamp(30px,6.4vw,58px);height:clamp(44px,8vw,72px);display:grid;place-items:center;border-radius:4px;font:700 clamp(24px,5vw,44px)/1 "Inter Tight",sans-serif;color:#fff;background:linear-gradient(#0f5f51 49%,#002a24 49% 51.5%,#0b5245 51.5%)}
-.name{display:flex;align-items:center;padding:4px clamp(10px,2vw,20px);border-radius:4px;background:#003a32;color:#a9cdc1;font-size:clamp(14px,2.2vw,20px);line-height:1.2}
-.shown .name{background:var(--lime);color:#00352d;font-weight:600}
-@media(prefers-reduced-motion:no-preference){.shown .name,.flap{animation:flip .28s ease-out}@keyframes flip{from{transform:rotateX(80deg)}}}
+/* daily */
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:28px 56px;align-items:center}
+.hero h1{font-size:clamp(38px,6vw,52px)}
+.lead{font-size:18px;margin-top:14px;max-width:44ch;color:#e3efe9}
+#dare{margin-top:16px;color:var(--lime);font-weight:600}
+.hero .tools{margin-top:22px}#streak{margin-top:16px;font-size:15px;color:#c4dbd2}
+button.big{font-size:19px;min-height:54px}
+.panel{background:#002a24;border-radius:10px;padding:clamp(14px,2.4vw,24px);display:grid;gap:18px}
+.flaps{display:flex;gap:4px;flex-wrap:wrap}
+.flap{width:clamp(34px,4.6vw,48px);aspect-ratio:4/5;display:grid;place-items:center;border-radius:4px;font:700 clamp(24px,3.4vw,36px)/1 "Inter Tight",sans-serif;color:#fff;background:linear-gradient(#0f5f51 49%,#002a24 49% 51.5%,#0b5245 51.5%)}
+@media(prefers-reduced-motion:no-preference){.flap{animation:flip .28s ease-out}@keyframes flip{from{transform:rotateX(80deg)}}}
+svg{display:block;width:100%;height:200px;overflow:visible}
+svg text{font:500 13px Inter,sans-serif;fill:#a9cdc1}svg .end{font:700 20px "Inter Tight",sans-serif;fill:#fff}
+#price{height:130px;margin-top:16px;background:#002a24;border-radius:8px}
+#how ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px 40px}#how b{display:block;font:700 20px/1.3 "Inter Tight",sans-serif}
+.gain{font:700 clamp(36px,7vw,56px)/1 "Inter Tight",sans-serif}
+#reveal{display:grid;gap:12px;justify-items:start;max-width:70ch}#reveal .gain{color:var(--act)}#reveal .gain.zero{color:var(--bad)}
+.lines{list-style:none;margin:0;padding:0}.lines li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--line)}.lines .num{font-size:24px}.lines p{color:var(--soft);max-width:80ch}
+textarea{width:100%;max-width:460px;font:inherit;color:inherit;background:var(--field);border:1px solid var(--line);border-radius:6px;padding:12px;resize:none}
 /* modes */
-#modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));column-gap:56px}
-#modes form{border-top:2px solid var(--ink);padding:18px 0 36px;display:grid;grid-template-rows:auto auto 1fr auto;gap:14px}
-#modes h2{font-size:28px}
-#modes form>p{color:var(--soft);max-width:56ch}
+header{border-bottom:1px solid #ffffff2e}
+nav{display:flex;align-items:center;justify-content:space-between;gap:0 24px;padding-inline:max(16px,calc((100vw - 1160px)/2))}
+nav a{color:#fff;text-decoration:none}
+.brand{font:700 20px/1 "Inter Tight",Inter,sans-serif;white-space:nowrap}
+.tabs{display:flex}.tabs a{display:grid;place-items:center;min-height:52px;padding:0 16px;font-size:16px;font-weight:500;color:#d5e6df;border-bottom:4px solid transparent;border-top:4px solid transparent;white-space:nowrap}
+.tabs a:hover{color:#fff}.tabs a[aria-current]{color:#fff;font-weight:600;border-bottom-color:var(--lime)}
+@media(min-width:700px){nav{padding-inline:max(32px,calc((100vw - 1160px)/2))}}
+@media(max-width:699px){nav{padding:0}.brand{display:none}.tabs{width:100%}.tabs a{flex:auto;padding:0 6px;font-size:15px}}
+.lead-in{display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;justify-content:space-between}.lead-in h1{font-size:clamp(34px,6vw,52px)}.lead-in>div:first-child{flex:1 1 320px}
+.lead-in .flap{width:clamp(48px,7vw,84px);font-size:clamp(34px,5vw,62px)}
+.setup{display:grid;gap:28px}.setup .opts{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:24px 48px}
+.setup .go{font-size:19px;min-height:54px}
 .opts{display:grid;gap:12px;align-content:start}
 fieldset{border:0;margin:0;padding:0}
 legend,.lab{font-size:14px;font-weight:600;padding:0;margin-bottom:5px;display:block}
@@ -100,16 +119,26 @@ dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10p
 </style>
 </head>
 <body>
+<header class="green"><nav aria-label="Games"><a class="brand" href="#daily">Ticker trivia</a><div class="tabs"><a href="#daily">Daily</a><a href="#name-all">Name all</a><a href="#sheet">Sheet</a><a href="#twist">Twist</a><a href="#learn">Learn</a></div></nav></header>
 <main id="home">
+  <div id="tabDaily">
   <section class="band green hero">
-    <div class="top"><div><h1>Ticker trivia</h1></div><p>Tap a row to see who trades under that symbol, then pick a game below.</p><button type="button" id="deal">New board</button></div>
-    <div id="board"></div>
+    <div class="pitch">
+      <h1>Ticker trivia</h1>
+      <p class="lead">Seven stock market prompts a day, the same for everyone. Obvious answers nudge your share price. Rare ones send it soaring.</p>
+      <p id="dare" hidden></p>
+      <div class="tools"><button type="button" class="go big" id="playDaily"></button><button type="button" id="practice">Practice run</button></div>
+      <p id="streak"></p>
+    </div>
+    <div class="panel"><div class="flaps" id="dayFlaps" aria-hidden="true"></div><svg id="homeChart" role="img" aria-label="Today's share price chart"></svg></div>
   </section>
-  <section class="band" id="modes">
-    <form data-mode="blitz"><h2>Name them all</h2><p>Type as many ticker symbols as you can before the clock runs out.</p><div class="opts"></div><div class="start"><button class="go">Start the clock</button><small></small></div></form>
-    <form data-mode="sheet"><h2>Fill the sheet</h2><p>A page of tickers with blanks beside them. Write in every company. Small typos are forgiven.</p><div class="opts"></div><div class="start"><button class="go">Get a sheet</button><small></small></div></form>
-    <form data-mode="twist"><h2>Name them with a twist</h2><p>The rule keeps changing: Nasdaq only, now industrials, now software, now AI. Give three that fit to clear each twist. You have 30 seconds for each.</p><div class="opts"></div><div class="start"><button class="go">Start the twists</button><small></small></div></form>
-    <form data-mode="learn"><h2>Who does this?</h2><p>Read what a company does and pick its name. Every answer comes with facts about all four choices.</p><div class="opts"></div><div class="start"><button class="go">Start learning</button><small></small></div></form>
+  <section class="band" id="how"><ol><li><b>Answer in 25 seconds</b>Type a ticker or a company name that fits the prompt.</li><li><b>Go for the rare one</b>Each answer adds $5 to $100. The less known the company, the more you get.</li><li><b>Share your price</b>The top score is $700. New prompts arrive at midnight.</li></ol></section>
+  </div>
+  <section id="modes">
+    <form data-mode="blitz" hidden><div class="band green lead-in"><div><h1>Name them all</h1><p class="lead">Type as many ticker symbols as you can before the clock runs out.</p></div><div class="flaps" aria-hidden="true"><span class="flap">A</span><span class="flap">A</span><span class="flap">P</span><span class="flap">L</span></div></div><div class="band setup"><div class="opts"></div><div class="start"><button class="go">Start the clock</button><small></small></div></div></form>
+    <form data-mode="sheet" hidden><div class="band green lead-in"><div><h1>Fill the sheet</h1><p class="lead">A page of tickers with blanks beside them. Write in every company. Small typos are forgiven.</p></div><div class="flaps" aria-hidden="true"><span class="flap">D</span><span class="flap">I</span><span class="flap">S</span><span class="flap">?</span></div></div><div class="band setup"><div class="opts"></div><div class="start"><button class="go">Get a sheet</button><small></small></div></div></form>
+    <form data-mode="twist" hidden><div class="band green lead-in"><div><h1>Name them with a twist</h1><p class="lead">The rule keeps changing: Nasdaq only, now industrials, now software, now AI. Give three that fit to clear each twist. You have 30 seconds for each.</p></div><div class="flaps" aria-hidden="true"><span class="flap">N</span><span class="flap">Y</span><span class="flap">S</span><span class="flap">E</span></div></div><div class="band setup"><div class="opts"></div><div class="start"><button class="go">Start the twists</button><small></small></div></div></form>
+    <form data-mode="learn" hidden><div class="band green lead-in"><div><h1>Who does this?</h1><p class="lead">Read what a company does and pick its name. Every answer comes with facts about all four choices.</p></div><div class="flaps" aria-hidden="true"><span class="flap">W</span><span class="flap">H</span><span class="flap">O</span><span class="flap">?</span></div></div><div class="band setup"><div class="opts"></div><div class="start"><button class="go">Start learning</button><small></small></div></div></form>
   </section>
   <footer class="band"><p id="about"></p></footer>
 </main>
@@ -122,17 +151,19 @@ dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10p
       <form class="enter" id="enter"><input type="text" id="guess" aria-label="Ticker symbol" placeholder="Type a ticker" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" maxlength="80"><button class="go">Enter</button><button type="button" id="skip" hidden>Skip</button></form>
       <p class="msg" id="msg" aria-live="polite"></p>
     </div>
+    <svg id="price" role="img" aria-label="Your share price" hidden></svg>
     <h2 id="q" hidden></h2>
   </section>
   <section class="band">
     <ul class="got" id="got"></ul>
+    <div id="reveal" aria-live="polite" hidden></div>
     <div id="sheetBox" hidden><div id="sheet"></div><div class="tools"><button type="button" class="go" id="finish">Finish and show answers</button></div></div>
     <div id="learnBox" hidden><div id="choices"></div><div id="fact" aria-live="polite" hidden></div></div>
   </section>
 </main>
 
 <main id="res" hidden>
-  <section class="band green"><h1 id="resHead"></h1><p id="resSub"></p><div class="tools"><button type="button" class="go" id="again">Play again</button><button type="button" id="drill" hidden>Practice the ones I missed</button><button type="button" id="back">All games</button></div></section>
+  <section class="band green"><h1 id="resHead"></h1><p id="resSub"></p><div class="tools"><button type="button" class="go" id="share" hidden>Share result</button><button type="button" class="go" id="again">Play again</button><button type="button" id="drill" hidden>Practice the ones I missed</button><button type="button" id="back">Back</button></div></section>
   <section class="band" id="body"></section>
 </main>
 

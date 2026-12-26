@@ -2,6 +2,7 @@
 
 A browser game about S&P 500 and Nasdaq stocks. Open `index.html`; there is nothing to install.
 
+- **Daily**: seven prompts a day, the same for everyone, 25 seconds each. Rarer answers score more. Results and challenge links can be shared.
 - **Name them all**: name as many tickers as you can in 1 to 15 minutes.
 - **Fill the sheet**: write the company beside each ticker, or the ticker beside each company.
 - **Name them with a twist**: the rule keeps changing (Nasdaq only, industrials, software, AI and so on).
@@ -13,6 +14,7 @@ A browser game about S&P 500 and Nasdaq stocks. Open `index.html`; there is noth
 
 - `build/sp500_wikipedia.csv`: S&P 500 members, sectors, headquarters (Wikipedia, CC BY-SA)
 - `build/nasdaqlisted.txt`: Nasdaq symbol directory (nasdaqtrader.com)
+- `build/views.csv`: Wikipedia page views, used to judge how rare a daily answer is (made by `build/fetch_views.py`)
 - `build/sp500.txt`, `build/nasdaq_extra.txt`: hand-written descriptions and flags
   (`1` household name, `A` AI-related, `S` software, `Y` cybersecurity, `D` defense)
 
